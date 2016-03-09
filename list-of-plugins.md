@@ -77,6 +77,15 @@ new webpack.ResolverPlugin([
 ])
 ```
 
+### `EnvironmentPlugin`
+
+This plugin will allow you to access to referenced environment variables through process.env
+
+``` javascript
+new webpack.EnvironmentPlugin([
+  "NODE_ENV"
+])
+
 ## output
 
 ### `BannerPlugin`
