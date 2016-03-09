@@ -85,6 +85,7 @@ This plugin will allow you to access to referenced environment variables through
 new webpack.EnvironmentPlugin([
   "NODE_ENV"
 ])
+```
 
 ## output
 
