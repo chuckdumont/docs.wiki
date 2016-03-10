@@ -631,15 +631,13 @@ Does not watch specified files matching provided paths or RegExps.
 
 ### [`HtmlWebpackPlugin`](https://github.com/ampedandwired/html-webpack-plugin) [![npm](https://img.shields.io/npm/dm/html-webpack-plugin.svg?style=flat-square)]()
 
-Generates a solid base html page for your web application with all your webpack generated css and js files built in.
-Supports custom templates, favicon, html-minifications and more: 
-
 ``` javascript
 HtmlWebpackPlugin = require('html-webpack-plugin');
 new HtmlWebpackPlugin({ title: 'Webpack App' })
 ```
 
-Uploads your content to s3. Can also run your html files through [cdnizer](https://www.npmjs.com/package/cdnizer) to change the url to match
+Generates a solid base html page for your web application with all your webpack generated css and js files built in.
+Supports custom templates, favicon, html-minifications and more: 
 
 ### [`S3Plugin`](https://github.com/MikaAK/s3-plugin-webpack) [![npm](https://img.shields.io/npm/dm/webpack-s3-plugin.svg?style=flat-square)]()
 
