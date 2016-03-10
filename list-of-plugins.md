@@ -190,7 +190,7 @@ new webpack.optimize.UglifyJsPlugin({
 
 With this the plugin will not mangle any occurrence of '$super', '$', 'exports' or 'require'.
  
-### [`ngAnnotatePlugin`](https://github.com/jeffling/ng-annotate-webpack-plugin)
+### [`ngAnnotatePlugin`](https://github.com/jeffling/ng-annotate-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ng-annotate-webpack-plugin.svg?style=flat-square)]()
 ``` javascript
 new ngAnnotatePlugin([options]);
 ```
@@ -388,11 +388,11 @@ Dll bundle: `output.libraryTarget = "commonjs2"`
 Dll consumer: `DllReferencePlugin.sourceType = "commonjs2"` `DllReferencePlugin.name = "./path/to/dll.js"`
 
 
-### [`AppCachePlugin`](https://github.com/lettertwo/appcache-webpack-plugin)
+### [`AppCachePlugin`](https://github.com/lettertwo/appcache-webpack-plugin) [![npm](https://img.shields.io/npm/dm/appcache-webpack-plugin.svg?style=flat-square)]()
 
 Generates a HTML5 Application Cache manifest
 
-### [`OfflinePlugin`](https://github.com/NekR/offline-plugin)
+### [`OfflinePlugin`](https://github.com/NekR/offline-plugin) [![npm](https://img.shields.io/npm/dm/offline-plugin.svg?style=flat-square)]()
 
 Plugin which brings offline support into your project. It generates `ServiceWorker` based on output files and chosen update strategy. `AppCache` is used as a fallback when `ServiceWorker` is not available.
 
@@ -407,11 +407,11 @@ new webpack.dependencies.LabeledModulesPlugin()
 
 Support Labeled Modules.
 
-### [`ComponentPlugin`](https://github.com/webpack/component-webpack-plugin)
+### [`ComponentPlugin`](https://github.com/webpack/component-webpack-plugin) [![npm](https://img.shields.io/npm/dm/component-webpack-plugin.svg?style=flat-square)]()
 
 Use [component](https://github.com/component/component) with webpack. This project has been deprecated.
 
-### [`AngularPlugin`](https://github.com/stackfull/angular-webpack-plugin)
+### [`AngularPlugin`](https://github.com/stackfull/angular-webpack-plugin) [![npm](https://img.shields.io/npm/dm/angular-webpack-plugin.svg?style=flat-square)]()
 
 Use angular.js modules with webpack.
 
@@ -498,11 +498,11 @@ $("#item") // <= just works
 // $ is automatically set to the exports of module "jquery"
 ```
 
-### [`RewirePlugin`](https://github.com/jhnns/rewire-webpack)
+### [`RewirePlugin`](https://github.com/jhnns/rewire-webpack) [![npm](https://img.shields.io/npm/dm/rewire-webpack.svg?style=flat-square)]()
 
 Use [rewire](https://github.com/jhnns/rewire) in webpack.
 
-### [`NgRequirePlugin`](https://github.com/randing89/ngrequire-webpack-plugin)
+### [`NgRequirePlugin`](https://github.com/randing89/ngrequire-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ngrequire-webpack-plugin.svg?style=flat-square)]()
 
 Automatically require AngularJS modules without explicitly write `require` statement. 
 ``` javascript
@@ -515,7 +515,7 @@ Automatically require AngularJS modules without explicitly write `require` state
 
 ## localization
 
-### [`I18nPlugin`](https://github.com/webpack/i18n-webpack-plugin)
+### [`I18nPlugin`](https://github.com/webpack/i18n-webpack-plugin) [![npm](https://img.shields.io/npm/dm/i18n-webpack-plugin.svg?style=flat-square)]()
 
 ``` javascript
 new I18nPlugin(translations: Object, fnName = "__": String)
@@ -629,7 +629,20 @@ Does not watch specified files matching provided paths or RegExps.
 
 * `paths` (array) an array of RegExps or absolute paths to directories or files to test against
 
-### [`S3Plugin`](https://github.com/MikaAK/s3-plugin-webpack)
+### [`HtmlWebpackPlugin`](https://github.com/ampedandwired/html-webpack-plugin) [![npm](https://img.shields.io/npm/dm/html-webpack-plugin.svg?style=flat-square)]()
+
+Generates a solid base html page for your web application with all your webpack generated css and js files built in.
+Supports custom templates, favicon, html-minifications and more: 
+
+``` javascript
+HtmlWebpackPlugin = require('html-webpack-plugin');
+new HtmlWebpackPlugin({ title: 'Webpack App' })
+```
+
+Uploads your content to s3. Can also run your html files through [cdnizer](https://www.npmjs.com/package/cdnizer) to change the url to match
+
+### [`S3Plugin`](https://github.com/MikaAK/s3-plugin-webpack) [![npm](https://img.shields.io/npm/dm/webpack-s3-plugin.svg?style=flat-square)]()
+
 
 ``` javascript
 S3Plugin = require('webpack-s3-plugin')
@@ -651,7 +664,7 @@ new S3Plugin({
 
 Uploads your content to s3. Can also run your html files through [cdnizer](https://www.npmjs.com/package/cdnizer) to change the url to match
 
-### [`BellOnBundlerErrorPlugin `](https://github.com/senotrusov/bell-on-bundler-error-plugin)
+### [`BellOnBundlerErrorPlugin `](https://github.com/senotrusov/bell-on-bundler-error-plugin) [![npm](https://img.shields.io/npm/dm/bell-on-bundler-error-plugin.svg?style=flat-square)]()
 
 ``` javascript
 var BellOnBundlerErrorPlugin = require('bell-on-bundler-error-plugin')
