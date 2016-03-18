@@ -199,7 +199,7 @@ Read more about [[Using loaders]] and [[Loaders]].
 
 # Static analysis
 
-When compiling all the modules a static analysis tries to find dependencies.
+When compiling all the modules run a static analysis trying to find it's dependencies.
 
 Traditionally this could only find simple stuff without expression, but i.e. `require("./template/" + templateName + ".jade")` is a common construct.
 
