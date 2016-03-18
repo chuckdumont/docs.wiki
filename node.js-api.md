@@ -62,11 +62,11 @@ An instance of `Watching` has the following method:
 
 The `Stats` object exposes these methods:
 
-### `stats.hasErrors`
+### `stats.hasErrors()`
 
 Returns `true` if there were errors while compiling.
 
-### `stats.hasWarnings`
+### `stats.hasWarnings()`
 
 Returns `true` if there were warnings while compiling.
 
