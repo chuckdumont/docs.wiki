@@ -207,4 +207,4 @@ Many libraries are written in different styles. Some of them are very weird...
 
 ## Strategy
 
-A clever parser would allow most existing code to run. If the developer does something weird it would try to find the most compatible solution.
+A clever parser would allow most existing code to run. If the developer does something weird, it would try to find the most compatible solution.
