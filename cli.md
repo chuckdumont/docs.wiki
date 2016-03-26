@@ -128,7 +128,7 @@ When using the CLI it's possible to have the following options in the configurat
 
 
 
-#### `watch`
+#### `--watch`
 
 Enter watch mode, which rebuilds on file change.
 
@@ -146,6 +146,6 @@ number: use polling with specified interval
 
 > Default: `undefined` 
 
-#### `stats`
+#### `--stats`
 
 Display options. See [[node.js API]] `Stats.toString()` for more details.
