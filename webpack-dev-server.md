@@ -273,6 +273,10 @@ var server = new WebpackDevServer(compiler, {
     "*": "http://localhost:9090"
   },
 
+  // pass [static options](http://expressjs.com/en/4x/api.html#express.static) to inner express server
+  staticOptions: {
+  },
+
   // webpack-dev-middleware options
   quiet: false,
   noInfo: false,
