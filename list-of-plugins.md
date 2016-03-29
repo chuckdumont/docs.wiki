@@ -87,6 +87,12 @@ new webpack.EnvironmentPlugin([
 ])
 ```
 
+In your code: 
+
+``` javascript
+var env = process.env.NODE_ENV;
+```
+
 ## output
 
 ### `BannerPlugin`
