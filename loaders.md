@@ -324,11 +324,11 @@ clearDependencies()
 
 Remove all dependencies of the loader result. Even initial dependencies and these of other loaders. Consider using `pitch`.
 
-### `values` (out)
+### `value`
 
-Pass values to the next loaders `inputValues`. If you know what your result exports if executed as module, set this value here (as a only element array).
+Pass values to the next loader. If you know what your result exports if executed as module, set this value here (as a only element array).
 
-### `inputValues`
+### `inputValue`
 
 Passed from the last loader. If you would execute the input argument as module, consider reading this variable for a shortcut (for performance).
 
