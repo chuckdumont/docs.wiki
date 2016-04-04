@@ -2,7 +2,7 @@
 
 The [webpack-dev-middleware](https://github.com/webpack/webpack-dev-middleware) is a small middleware for a connect-based middleware stack. It uses webpack to compile assets in-memory and serve them.  When a compilation is running every request to the served webpack assets is blocked until we have a stable bundle.
 
-
+> Now, [koa-webpack-middleware](https://github.com/leecade/koa-webpack-middleware) ready for [koa2](https://github.com/koajs/koa/tree/v2.x) ecosystem also with HMR supports.
 
 You can use it in two modes:
 
