@@ -213,7 +213,7 @@ There are some additional options:
 * `--quiet`: don't output anything to the console.
 * `--no-info`: suppress boring information.
 * `--colors`: add some colors to the output.
-* `--no-colors`: don't used colors in the output.
+* `--no-colors`: don't use colors in the output.
 * `--host <hostname/ip>`: hostname or IP.
 * `--port <number>`: port.
 * `--inline`: embed the _webpack-dev-server_ runtime into the _bundle_.
