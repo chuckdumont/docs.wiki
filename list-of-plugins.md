@@ -681,3 +681,19 @@ plugins: [
 ```
 
 Get notification on bundler build errors. On that occasion, a bell character will be written to STDERR output.
+
+### [`WebpackShellPlugin `](https://github.com/1337programming/webpack-shell-plugin) [![npm](https://img.shields.io/npm/dm/webpack-shell-plugin.svg?style=flat-square)]()
+
+``` javascript
+const WebpackShellPlugin = require('webpack-shell-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new WebpackShellPlugin({
+      onBuildStart: ['echo "Starting"'],
+      onBuildEnd: ['python script.py', 'node script.js', 'haxe game.hx && ssh -i /myPems/key.pem BObama@healthcare.gov']
+    })
+  ]
+}
+```
