@@ -288,7 +288,7 @@ var server = new WebpackDevServer(compiler, {
   },
   publicPath: "/assets/",
   headers: { "X-Custom-Header": "yes" },
-  stats: { colors: true },
+  stats: { colors: true }
 });
 server.listen(8080, "localhost", function() {});
 // server.close();
