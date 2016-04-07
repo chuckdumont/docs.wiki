@@ -153,8 +153,8 @@ The Webpack dev server makes use of [node-http-proxy](https://github.com/nodejit
 proxy: {
   '/some/path*': {
     target: 'https://other-server.example.com',
-    secure: false,
-  },
+    secure: false
+  }
 }
 ```
 
