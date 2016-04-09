@@ -697,4 +697,4 @@ var plugins = [];
   ]
 }
 ```
-This plugin fires shell commands before and after webpack builds. Great for reporting tools, testing, or opening your browser for development. Learn more [here](https://github.com/1337programming/webpack-shell-plugin)
+Fires shell commands before and after webpack builds. Great for reporting tools, testing, or opening your browser for development. Learn [more](https://github.com/1337programming/webpack-shell-plugin).
