@@ -692,8 +692,9 @@ var plugins = [];
   plugins: [
     new WebpackShellPlugin({
       onBuildStart: ['echo "Starting"'],
-      onBuildEnd: ['python script.py', 'node script.js', 'haxe game.hx && ssh -i /myPems/key.pem BObama@healthcare.gov']
+      onBuildEnd: ['python pi.py', 'node openBrowser.js', 'haxe game.hx && ssh -i /myPems/key.pem BObama@healthcare.gov']
     })
   ]
 }
 ```
+This plugin fires shell commands before and after webpack builds. Great for reporting tools, testing, or opening your browser for development. Learn more [here](https://github.com/1337programming/webpack-shell-plugin)
