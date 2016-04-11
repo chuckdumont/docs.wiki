@@ -306,7 +306,7 @@ addDependency(file: string)
 dependency(file: string) // shortcut
 ```
 
-Add a file as dependency of the loader result.
+Add a file as dependency of the loader result in order to make them watchable.
 
 ### `addContextDependency`
 
