@@ -222,7 +222,7 @@ There are some additional options:
 * `--lazy`: no watching, compiles on request (cannot be combined with `--hot`).
 * `--https`: serves _webpack-dev-server_ over HTTPS Protocol. Includes a self-signed certificate that is used when serving the requests.
 * `--cert`, `--cacert`, `--key`: Paths the certificate files.
-* `--open`: opens the url in default browser.
+* `--open`: opens the url in default browser (for webpack-dev-server versions > 2.0).
 * `--history-api-fallback`: enables support for history API fallback.
 
 ### Additional configuration options
