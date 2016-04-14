@@ -214,7 +214,7 @@ There are some additional options:
 * `--no-info`: suppress boring information.
 * `--colors`: add some colors to the output.
 * `--no-colors`: don't use colors in the output.
-* `--host <hostname/ip>`: hostname or IP.
+* `--host <hostname/ip>`: hostname or IP. `0.0.0.0` binds to all hosts.
 * `--port <number>`: port.
 * `--inline`: embed the _webpack-dev-server_ runtime into the _bundle_.
 * `--hot`: adds the `HotModuleReplacementPlugin` and switch the server to _hot mode_. Note: make sure you don't add `HotModuleReplacementPlugin` twice.
