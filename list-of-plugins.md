@@ -698,3 +698,25 @@ var plugins = [];
 }
 ```
 Fires shell commands before and after webpack builds. Great for reporting tools, testing, or opening your browser for development. Learn [more](https://github.com/1337programming/webpack-shell-plugin).
+
+### [`WebpackAngularResourcePlugin `](https://github.com/liyutech/webpack-angular-resource-plugin)
+``` javascript
+In the entry point where the main AngularJS module is defined:
+
+var angularResourceUtil = require('webpack-angular-resource-plugin');
+
+Require all css files under the current directory and its subdirectories:
+
+var styleContext = require.context(".", true, /.css$/);
+
+angularResourceUtil.requireAll(styleContext);
+
+Define the main Angular module. Also require all files whose name end with .controller.js which contain submodules. Notice that the module names are returned as an array and passed to the factory method as dependencies of the main module:
+
+var controllerContext = require.context('.', true, /\.controller\.js$/)
+
+module.exports = {
+	default:angular.module('app', angularResourceUtil.requireAll(controllerContext))
+}
+```
+Require all AngularJS modules for a Webpack project and return an array of the module names that can be used as dependencies of the main module. Can also batch require other resources such as style sheets and images. Learn [more](https://github.com/liyutech/webpack-angular-resource-plugin).
