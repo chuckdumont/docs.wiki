@@ -214,6 +214,7 @@ There are some additional options:
 * `--no-info`: suppress boring information.
 * `--colors`: add some colors to the output.
 * `--no-colors`: don't use colors in the output.
+* `--compress`: use gzip compression.
 * `--host <hostname/ip>`: hostname or IP. `0.0.0.0` binds to all hosts.
 * `--port <number>`: port.
 * `--inline`: embed the _webpack-dev-server_ runtime into the _bundle_.
@@ -264,6 +265,9 @@ var server = new WebpackDevServer(compiler, {
   // Set this as true if you want to access dev server from arbitrary url.
   // This is handy if you are using a html5 router.
   historyApiFallback: false,
+
+  // Set this if you want to enable gzip compression for assets
+  compress: true,
 
   // Set this if you want webpack-dev-server to delegate a single path to an arbitrary server.
   // Use "*" to proxy all paths to the specified server.
