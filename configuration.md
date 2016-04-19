@@ -343,7 +343,7 @@ Possible values are:
 
 `false` - Disable cross-origin loading.
 
-`"anonymous"` - Cross-origin loading is enabled. When using `anonymous` no credentials will be send with the request.
+`"anonymous"` - Cross-origin loading is enabled. When using `anonymous` no credentials will be sent with the request.
 
 `"use-credentials"` - Cross-origin loading is enabled and credentials will be send with the request.
 
