@@ -365,7 +365,7 @@ Each item can have these properties:
 
 * `test`: A condition that must be met
 * `exclude`: A condition that must not be met
-* `include`: A condition that must be met
+* `include`: Used to match the directories
 * `loader`: A string of "!" separated loaders
 * `loaders`: An array of loaders as string
 
