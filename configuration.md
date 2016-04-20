@@ -365,7 +365,7 @@ Each item can have these properties:
 
 * `test`: A condition that must be met
 * `exclude`: A condition that must not be met
-* `include`: Used to match the directories
+* `include`: An array of paths or files where the imported files will be transformed by the loader
 * `loader`: A string of "!" separated loaders
 * `loaders`: An array of loaders as string
 
