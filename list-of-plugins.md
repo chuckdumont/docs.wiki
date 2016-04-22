@@ -720,3 +720,17 @@ module.exports = {
 }
 ```
 Require all AngularJS modules for a Webpack project and return an array of the module names that can be used as dependencies of the main module. Can also batch require other resources such as style sheets and images. Learn [more](https://github.com/liyutech/webpack-angular-resource-plugin).
+
+### [`WebpackBrowserPlugin `](https://github.com/1337programming/webpack-browser-plugin) [![npm](https://img.shields.io/npm/dm/webpack-browser-plugin.svg?style=flat-square)]()
+
+``` javascript
+const WebpackBrowserPlugin = require('webpack-browser-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new WebpackShellPlugin();
+  ]
+}
+```
+Automatically opens a browser to your application after webpack or webpack-dev-server completes. If webpack is used, browser-sync is used to launch your build. Learn [more](https://github.com/1337programming/webpack-shell-plugin).
