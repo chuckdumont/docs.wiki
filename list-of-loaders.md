@@ -186,3 +186,4 @@
 * [`html-test`](https://github.com/wombleton/html-test-loader) Test your html templates (for example) for analytics.
 * [`stylelint`](https://github.com/adrianhall/stylelint-loader) Preloader for linting SASS and SCSS with style lint
 * [`scsslint`](https://github.com/domjtalbot/scsslint-loader): PreLoader for linting Scss using [scss-lint](https://github.com/brigade/scss-lint).
+* [`documentation`](https://github.com/domjtalbot/documentation-loader): Javascript documentation with [DocumentationJS](https://github.com/documentationjs/documentation) 
