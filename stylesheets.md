@@ -128,10 +128,11 @@ module.exports = {
 
 You'll get these output files:
 
-* `posts.js` `posts.css`
-* `post.js` `post.css`
-* `about.js` `about.css`
+* `posts.js`
+* `post.js`
+* `about.js`
 * `1.js` `2.js` (don't contain embedded styles)
+* `style.css`
 
 ## styles in commons chunk
 
