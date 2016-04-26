@@ -185,6 +185,13 @@ A demonstration of implementing cache busting for client-side assets with Webpac
 
 ## Talks
 
+### [webpack: your final module bundler](http://jellybellydev.github.io/webpack-presentation) at [RomeJS User Group](http://www.meetup.com/it-IT/RomaJS/events/228251111/)
+* slide: http://jellybellydev.github.io/webpack-presentation
+* example: https://github.com/JellyBellyDev/webpack-examples
+* video: https://www.youtube.com/watch?v=mkcyvJNBPUk<br>
+
+2016-02-17 [@JellyBellyDev](https://twitter.com/JellyBellyDev)<br>
+
 ### [An Efficient Static Assets Pipeline with Webpack](https://www.youtube.com/watch?v=w1dAb_Umt8o)
 
 This talk explains how to use Webpack to build an efficient static assets pipeline. The [sample app](https://github.com/theasta/paris-webpack-react) and the [slides](https://speakerdeck.com/theasta/an-efficient-static-assets-pipeline-with-webpack) are available online.<br>
