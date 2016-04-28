@@ -734,3 +734,21 @@ var plugins = [];
 }
 ```
 Automatically opens a browser to your application after webpack or webpack-dev-server completes. If webpack is used, browser-sync is used to launch your build. Learn [more](https://github.com/1337programming/webpack-shell-plugin).
+
+
+
+### [`FaviconsWebpackPlugin `](https://github.com/jantimon/favicons-webpack-plugin) [![npm](https://img.shields.io/npm/dm/favicons-webpack-plugin.svg?style=flat-square)]()
+
+``` javascript
+const FaviconsWebpackPlugin = require('favicons-webpack-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new new FaviconsWebpackPlugin('my-logo.png')
+  ]
+}
+```
+Automatically generates over 30 favicons (configurable) for Android iOs and the different Desktop browsers out of one source png. Integrates well with the html-webpack-plugin.Learn [more](https://github.com/jantimon/favicons-webpack-plugin).
+
+
