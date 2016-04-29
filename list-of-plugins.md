@@ -729,7 +729,7 @@ const WebpackBrowserPlugin = require('webpack-browser-plugin');
 var plugins = [];
 {
   plugins: [
-    new WebpackShellPlugin();
+    new WebpackBrowserPlugin();
   ]
 }
 ```
