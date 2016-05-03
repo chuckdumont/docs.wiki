@@ -37,7 +37,7 @@ To load your bundled files, you will need to create an `index.html` file in the 
   <title>Document</title>
 </head>
 <body>
-  <script src="bundle.js"></script>
+  <script src="assets/bundle.js"></script>
 </body>
 </html>
 ```
