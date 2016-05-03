@@ -745,7 +745,7 @@ const FaviconsWebpackPlugin = require('favicons-webpack-plugin');
 var plugins = [];
 {
   plugins: [
-    new new FaviconsWebpackPlugin('my-logo.png')
+    new FaviconsWebpackPlugin('my-logo.png')
   ]
 }
 ```
