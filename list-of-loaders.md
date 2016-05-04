@@ -29,6 +29,8 @@
 * [`block-loader`](https://www.npmjs.com/package/block-loader) Generic loader for rewriting only parts of files, based on content start/end delimiters.
 * [`bundler-configuration`](https://www.npmjs.com/package/bundler-configuration-loader) Bundler configuration loader, a tool to include bundler configuration in the resulting build.
 * [`console`](https://github.com/eedrah/console-loader): Prints the resolved require of webpack to the console.
+* [`solc`](https://github.com/uzyn/solc-loader): Compiles Solidity code (`.sol`) and returns JavaScript objects with Application Binary Interface (ABI) and bytecode ready for deployment to Ethereum.
+* [`web3`](https://github.com/uzyn/web3-loader): Deploys Ethereum VM bytecode and returns ready-to-use JS instances of deployed smart contracts. Also returns initialized Web3 object.
 
 ## packaging
 
