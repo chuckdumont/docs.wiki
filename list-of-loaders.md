@@ -21,6 +21,8 @@
 * [`render-placement`](https://github.com/zackify/render-placement-loader): Adds React.render to your component for you (not very practical in most cases)
 * [`xml`](https://github.com/gisikw/xml-loader): Loads XML as JSON.
 * [`svg-react`](https://github.com/jhamlet/svg-react-loader): Load SVG files as JSX-ified React.createClass declarations.
+* [`svg-url`](https://github.com/bhovhannes/svg-url-loader): Loads SVG file as utf-8 encoded data:URI string.
+* [`svg-as-symbol`](https://github.com/bhovhannes/svg-as-symbol-loader): Wraps content of root element of source SVG file  inside `symbol` element and returns resulting markup.
 * [`base64`](https://github.com/antelle/base64-loader): Loads file content as base64 string
 * [`ng-annotate`](https://github.com/huston007/ng-annotate-loader): A loader to annotate dependency injections in `Angular.js` applications.
 * [`node`](https://github.com/webpack/node-loader): Loads `.node` files that are produced using node-gyp.
