@@ -702,7 +702,7 @@ Choose a developer tool to enhance debugging.
 
 `cheap-module-source-map` - A SourceMap without column-mappings. SourceMaps from loaders are simplified to a single mapping per line.
 
-Prefixing `@`, `#` or `#@` will enforce a pragma style. (Defaults to `#`, recommended)
+Prefixing `@`, `#` or `#@` will enforce a pragma style. (Defaults to `@` in `webpack@1` and `#` in `webpack@2`; using `#` is recommended)
 
 Combinations are possible. `hidden`, `inline`, `eval` and pragma style are exclusive.
 
