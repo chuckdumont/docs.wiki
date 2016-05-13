@@ -65,6 +65,7 @@
 * [`s3`](https://github.com/benderTheCrime/s3-loader "s3-loader") Pull assets from s3 based on filename, path, and desired environment.
 * [`path-replace`](https://github.com/cvgellhorn/path-replace-loader) Replace a given base path with another path for dynamic module loading
 * [`react-intl`](https://github.com/danilobuerger/react-intl-loader) Loads react-intl locale data via `require.ensure`
+* [`font-subset`](https://github.com/dematerializer/font-subset-loader): Loads a transformed font resource that contains only a specified subset of glyphs with all other glyphs stripped out.
 
 ## dialects
 
