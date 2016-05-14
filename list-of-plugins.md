@@ -737,7 +737,7 @@ Automatically opens a browser to your application after webpack or webpack-dev-s
 
 
 
-### [`FaviconsWebpackPlugin `](https://github.com/jantimon/favicons-webpack-plugin) [![npm](https://img.shields.io/npm/dm/favicons-webpack-plugin.svg?style=flat-square)]()
+### [`FaviconsWebpackPlugin`](https://github.com/jantimon/favicons-webpack-plugin) [![npm](https://img.shields.io/npm/dm/favicons-webpack-plugin.svg?style=flat-square)]()
 
 ``` javascript
 const FaviconsWebpackPlugin = require('favicons-webpack-plugin');
@@ -749,6 +749,4 @@ var plugins = [];
   ]
 }
 ```
-Automatically generates over 30 favicons (configurable) for Android iOs and the different Desktop browsers out of one source png. Integrates well with the html-webpack-plugin.Learn [more](https://github.com/jantimon/favicons-webpack-plugin).
-
-
+Automatically generates over 30 favicons (configurable) for Android, iOS, and the different desktop browsers from one source png. Integrates well with the html-webpack-plugin.
