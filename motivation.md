@@ -55,11 +55,11 @@ It's used on server-side by [node.js](http://nodejs.org).
 
 * Server-side modules can be reused
 * There are already many modules in this style (npm)
-* very simple and easy to use.
+* Very simple and easy to use.
 
 #### Cons
 
-* blocking calls do not apply well on networks. Network requests are asynchronous.
+* Blocking calls do not apply well on networks. Network requests are asynchronous.
 * No parallel require of multiple modules
 
 #### Implementations
