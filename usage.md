@@ -40,7 +40,7 @@ Create an npm project structure.  We'll use bin for this quickstart but it could
 	mkdir src
 	mv *.js src
 	npm init (answer the questions)
-	npm i --save-dev webpack (you don\'t need webpack at runtime so it\'s a dev dependency)
+	npm i --save-dev webpack (you don't need webpack at runtime so it's a dev dependency)
 		
 Create a webpack.config.js file that includes the webpack module and specifies your entry point (now src/app.js):
 
