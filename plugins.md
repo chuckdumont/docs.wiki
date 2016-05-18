@@ -514,7 +514,7 @@ Plugins are allowed to modify the object or to pass a new similar object to the 
 
 #### `after-resolve(data)` async waterfall
 
-After the factory has resolved the request. The `data` object has this properties:
+After the factory has resolved the request. The `data` object has these properties:
 
 * `request` The resolved request. It acts as an identifier for the NormalModule.
 * `userRequest` The request the user entered. It's resolved, but does not contain pre or post loaders.
