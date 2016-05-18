@@ -70,7 +70,7 @@ Examples:
 
 ##### The file sets a property on `window` `window.XModule = ...`.
 
-`require("imports?window=>{}!exports?window.XModule!./file.js`
+`require("imports?window=>{}!exports?window.XModule!./file.js")`
 
 
 
