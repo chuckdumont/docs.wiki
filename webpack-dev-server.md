@@ -199,6 +199,31 @@ proxy: {
 }
 ```
 
+### Proxying local virtual hosts
+
+It seems that `node-http-proxy` pre-resolve the local hostnames into `localhost`, you will need the following config to fix the proxy request
+
+```javascript
+var server = new webpackDevServer(compiler, {
+  quiet: false,
+  stats: { colors: true },
+  proxy: {
+    "/api": {
+      "target": {
+        "host": "action-js.dev",
+        "protocol": 'http:',
+        "port": 80
+      },
+      ignorePath: true,
+      changeOrigin: true,
+      secure: false
+    }
+  }
+});
+server.listen(8080);
+```
+
+
 ## webpack-dev-server CLI
 
 ``` sh
