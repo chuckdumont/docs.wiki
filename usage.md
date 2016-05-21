@@ -1,13 +1,16 @@
 
 ## Installation
 
-Installation is via npm:
+You can install webpack via npm:
 
     npm install webpack -g
 
+> __Note:__ We’re installing webpack globally for demonstration purposes. When you are building a real application, it’s more advisable to install webpack as a `devDependency` of your project.
+
+
 ## Create a modular JavaScript project
 
-We can define modules in JavaScript using the CommonJS syntax, as for Node:
+We can define modules in JavaScript using the CommonJs syntax:
 
 **cats.js**
 
@@ -16,22 +19,30 @@ We can define modules in JavaScript using the CommonJS syntax, as for Node:
 
 **app.js (Entry Point)**
 
-To properly determine what modules need to be loaded and the order they need to be loaded in you need to specify an entry point for your application (equivalent to Node's default index.js).  For this quickstart we'll use app.js:
-
     cats = require('./cats.js');
     console.log(cats);
 
-## 5 Second QuickStart 
+The entry point is where your application will start, and where webpack will start tracking dependencies between modules.
 
-Give Webpack the entry point (app.js) and specify an output file (app.bundle.js):
+
+## webpack in 5 seconds
+
+Give webpack the entry point (app.js) and specify an output file (app.bundle.js):
 
     webpack ./app.js app.bundle.js
 
-Run node app.bundle.js and marvel in your abundance of cats.
+webpack will read and analyze the entry point and its dependencies (including transitive dependencies), and bundle them all into `app.bundle.js`.
 
-	node app.bundle.js
-	["dave", "henry", "martha"]
-		
+<img src="https://dtinth.github.io/webpack-docs-images/usage/how-it-works.png" width="700" />
+
+Now your bundle is ready to be run. Run `node app.bundle.js` and marvel in your abundance of cats.
+
+    node app.bundle.js
+    ["dave", "henry", "martha"]
+
+You can also use the bundle in the browser.
+
+
 ## 2 Minute Quickstart
 
 Create an npm project structure.  We'll use bin for this quickstart but it could be app, controllers, etc. Move app.js and cats.js to the src directory and intialize the npm project.
