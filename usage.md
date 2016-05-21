@@ -33,7 +33,7 @@ Give webpack the entry point (app.js) and specify an output file (app.bundle.js)
 
 webpack will read and analyze the entry point and its dependencies (including transitive dependencies), and bundle them all into `app.bundle.js`.
 
-<img src="https://dtinth.github.io/webpack-docs-images/usage/how-it-works.png" width="700" />
+<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/how-it-works.png" width="700" /></p>
 
 Now your bundle is ready to be run. Run `node app.bundle.js` and marvel in your abundance of cats.
 
