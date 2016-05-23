@@ -58,7 +58,7 @@ In real-world webpack projects, we’ll separate the source files from the bundl
 
 Our final project structure will look like this:
 
-<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/project-structure.png" width="700" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/dtinth/webpack-docs-images/2459637650502958669ea6b11bf49dc0b3b083ae/usage/project-structure.png" width="700" /></p>
 
 > In the wild, there are many project structures. Some projects use `app` instead of `src`. Some projects use `dist` or `build` instead of `bin`. Projects with test usually use `test`, `tests`, `spec`, `specs` or colocate the test files in the source folder.
 
