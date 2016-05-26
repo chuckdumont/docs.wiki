@@ -126,9 +126,9 @@ As your project grows and your configuration becomes more complex, it becomes un
 
 ## Using loaders
 
-webpack only supports JavaScript modules natively, but most people will be using a transpiler for ES2015, CoffeeScript, TypeScript, etc. Using these modules in webpack are possible by using “[loaders](https://webpack.github.io/docs/using-loaders.html "Using Loaders").”
+webpack only supports JavaScript modules natively, but most people will be using a transpiler for ES2015, CoffeeScript, TypeScript, etc. They can be used in webpack by using “[loaders](https://webpack.github.io/docs/using-loaders.html "Using Loaders").”
 
-Loaders are special modules that can be used by webpack to load other modules (written in another language) into JavaScript (that webpack understands). For example, [`babel-loader`](https://github.com/babel/babel-loader) uses Babel to load ES2015 files.
+Loaders are special modules webpack uses to ‘load’ other modules (written in another language) into JavaScript (that webpack understands). For example, [`babel-loader`](https://github.com/babel/babel-loader) uses Babel to load ES2015 files.
 
 <p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/babel-loader.png" width="700" /></p>
 
