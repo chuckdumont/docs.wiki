@@ -105,15 +105,13 @@ module.exports = {
 
 ## Running webpack
 
-This time, just run:
+With the configuration file in place, you can now simply run:
 
 ```
 webpack
 ```
 
-In this case, webpack will read the configuration from `webpack.config.js`, so no need to specify the entry point this time.
-
-It will build the bundle, and save it as `bin/app.bundle.js`. If you examine webpack's output you'll see that it included both source files. Run `bin/app.bundle.js` and you'll get your list of cats again.
+webpack will read the configuration file, build the bundle, and save it as `bin/app.bundle.js`. If you examine webpack's output you'll see that it included both source files. Run `bin/app.bundle.js` and you'll get your list of cats again.
 
 ```
 node bin/app.bundle.js
@@ -125,28 +123,101 @@ You can also `require()` modules installed via npm with no extra configuration.
 
 ## Using loaders
 
-Most people will be using a transpiler for ES6, CoffeScript, TypeScript, etc.  We're going to tell webpack to run our source files through babel so we can use React and JSX.  We'll do this by specifying a [loader](https://webpack.github.io/docs/using-loaders.html "Using Loaders") for JS(X) files.  Webpack will use the loader to parse the files before including them in the bundle.  To add babel as a loader, you add the the module/loader section to your webpack.config.js file:
+webpack only supports JavaScript modules natively, but most people will be using a transpiler for ES2015, CoffeeScript, TypeScript, etc. Using these modules in webpack are possible by using “[loaders](https://webpack.github.io/docs/using-loaders.html "Using Loaders").”
 
-	const webpack = require('webpack');
+Loaders are special modules that can be used by webpack to load other modules (written in another language) into JavaScript (that webpack understands). For example, [`babel-loader`](https://github.com/babel/babel-loader) uses Babel to load ES2015 files.
 
-	module.exports = {
-		entry: './src/app.js',
-		output: {
-			path: './bin',
-			filename: 'app.bundle.js',
-		},
-		module: {
-			loaders: [{
-				test: /\.jsx?$/,
-				exclude: /node_modules/,
-				loader: 'babel',
-	        }]
-		}
-	}
+<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/babel-loader.png" width="700" /></p>
 
-You'll need to include babel-core and babel-loader as dev dependencies (For an actual project you'll need to include the supporting babel plugins as well, like babel-preset-es2015):
+[`json-loader`](https://github.com/webpack/json-loader) loads JSON files (simply by prepending `module.exports =` to turn it into a CommonJs module).
 
- 	npm i --save-dev babel-core babel-loader
+<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/json-loader.png" width="700" /></p>
+
+Loaders can be chained, and sometimes you need to chain loaders together. For example, [`yaml-loader`](https://github.com/okonet/yaml-loader) only converts YAML into JSON. Therefore, you need to chain it into `json-loader` so that it can be used.
+
+<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/yaml-loader.png" width="700" /></p>
+
+### Transpiling ES2015 using `babel-loader`
+
+In this example, we're going to tell webpack to run our source files through [Babel](https://babeljs.io/) so we can use ES2015 features.
+
+1. Install Babel and the presets:
+
+    ```
+    npm install --save-dev babel-core babel-preset-es2015
+    ```
+
+2. Install `babel-loader`:
+
+    ```
+    npm install --save-dev babel-loader
+    ```
+
+3. Configure Babel to use these presets by adding `.babelrc`
+
+    ```
+    { "presets": [ "es2015" ] }
+    ```
+
+4. Modify `webpack.config.js` to process all `.js` files using `babel-loader`.
+
+    ```js
+    module.exports = {
+        entry: './src/app.js',
+        output: {
+            path: './bin',
+            filename: 'app.bundle.js',
+        },
+        module: {
+            loaders: [{
+                test: /\.js$/,
+                exclude: /node_modules/,
+                loader: 'babel-loader',
+            }]
+        }
+    }
+    ```
+
+    > We are excluding `node_modules` here because otherwise all external libraries will also go through Babel, slowing down compilation.
+
+5. Install the libraries you want to use (in this example, jQuery):
+
+    ```
+    npm install --save jquery babel-polyfill
+    ```
+
+    > We are using `--save` instead of `--save-dev` this time, as these libraries will be used in runtime. We also use `babel-polyfill` so that ES2015 APIs are available in older browsers.
+
+6. Edit `src/app.js`:
+
+    ```js
+    import 'babel-polyfill';
+    import cats from './cats';
+    import $ from 'jquery';
+
+    $('<h1>Cats</h1>').appendTo('body');
+    const ul = $('<ul></ul>').appendTo('body');
+    for (const cat of cats) {
+        $('<li></li>').text(cat).appendTo(ul);
+    }
+    ```
+
+7. Bundle the modules using webpack:
+
+    ```
+    webpack
+    ```
+
+8. Add `index.html` so this app can be run:
+
+    ```html
+    <!DOCTYPE html><body>
+    <script src="bin/app.bundle.js"></script>
+    ```
+
+When you open `index.html`, you should now see a list of cats!
+
+<p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/cats.png" width="700" /></p>
 
 There are a number of [different loaders](https://webpack.github.io/docs/list-of-loaders.html "List of Loaders") you can use to include files in your app bundle, including css and image loaders.
 
