@@ -88,37 +88,40 @@ Our final project structure will look like this:
     ```
 
 
-## Creating a webpack configuration file
-		
-Create a `webpack.config.js` file:
+## Moving to a configuration file.
 
-```js
-module.exports = {
-    entry: './src/app.js',
-    output: {
-        path: './bin',
-        filename: 'app.bundle.js'
-    }
-};
-```
+As your project grows and your configuration becomes more complex, it becomes unwieldy to configure webpack from the command line. Let’s create a configuration file instead.
 
+1. Create `webpack.config.js`:
 
-## Running webpack
+    ```js
+    module.exports = {
+        entry: './src/app.js',
+        output: {
+            path: './bin',
+            filename: 'app.bundle.js'
+        }
+    };
+    ```
 
-With the configuration file in place, you can now simply run:
+    > A webpack configuration file is a Node-style module. So you can run any kind of code here, as long as a configuration object is exported out of this module.
 
-```
-webpack
-```
+2. With the configuration file in place, you can now simply run webpack like this:
 
-webpack will read the configuration file, build the bundle, and save it as `bin/app.bundle.js`. If you examine webpack's output you'll see that it included both source files. Run `bin/app.bundle.js` and you'll get your list of cats again.
+    ```
+    webpack
+    ```
 
-```
-node bin/app.bundle.js
-["dave", "henry", "martha"]
-```
+    > webpack will read the configuration file, build the bundle, and save it as `bin/app.bundle.js`. If you examine webpack's output you'll see that it included both source files.
 
-You can also `require()` modules installed via npm with no extra configuration.
+3. Run `bin/app.bundle.js` and you'll get your list of cats again.
+
+    ```
+    node bin/app.bundle.js
+    ["dave", "henry", "martha"]
+    ```
+
+> You can also `require()` modules installed via npm with no extra configuration.
 
 
 ## Using loaders
