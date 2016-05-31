@@ -160,6 +160,7 @@
 ## translation
 
 * [`po`](https://github.com/perchlayer/po-loader): Loads a PO gettext file and returns JSON
+* [`po2mo`](https://github.com/rubencosta/po2mo-loader): Compiles gettext PO files to MO files
 * [`format-message`](https://github.com/thetalecrafter/format-message-loader): Compiles translations to ICU Message Format strings in [`formatMessage`](https://github.com/thetalecrafter/format-message) calls
 * [`jsxlate`](https://github.com/drd/jsxlate-loader): Transform React source code for use with [`jsxlate`](https://github.com/drd/jsxlate)
 * [`angular-gettext`](https://github.com/princed/angular-gettext-loader) Compiles `.po` files as `Angular.js` module or `json` to be used with `angular-gettext`.
