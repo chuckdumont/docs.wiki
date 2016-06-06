@@ -43,4 +43,4 @@ Read more about [[expressions in dependencies | Context]], [[CommonJs]] and [[AM
 
 webpack features a rich plugin system. Most internal features are based on this plugin system. This allows you to customize webpack for your needs and distribute common plugins as open source.
 
-Read more about [[Plugins]].a
+Read more about [[Plugins]].
