@@ -13,8 +13,9 @@ module.exports = {
   }
 };
 ```
-
 You have an `app` folder with your initial entry point that _webpack_ will bundle into a `bundle.js` file in the `build` folder.
+
+**NOTE:** The webpack dev server is a separate NPM package, which can be installed with the command `npm install webpack-dev-server`.
 
 ## Content Base
 The _webpack-dev-server_ will serve the files in the current directory, unless you configure a specific content base. 
