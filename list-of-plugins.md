@@ -374,7 +374,7 @@ new DllReferencePlugin({
 
 * `context`: (**absolute path**) context of requests in the manifest (or content property)
 * `scope` (optional): prefix which is used for accessing the content of the dll
-* `minifest` (object): an object containing `content` and `name`
+* `manifest` (object): an object containing `content` and `name`
 * `name` (optional): the name where the dll is exposed (defaults to `manifest.name`) (see also `externals`)
 * `sourceType` (optional): the type how the dll is exposed (defaults to `"var"`) (see also `externals`)
 * `content` (optional): the mappings from request to module id (defaults to `manifest.content`)
