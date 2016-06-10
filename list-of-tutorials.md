@@ -1,5 +1,7 @@
 ## Books
 
+### [React Speed Coding - 2 chapters on Webpack for React](https://leanpub.com/reactspeedcoding)
+
 ### [Pro React - Webpack Appendix](http://www.pro-react.com/materials/appendixA/)
 
 ### [SurviveJS - Webpack and React](http://survivejs.com/)
