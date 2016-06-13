@@ -6,7 +6,7 @@ webpack has three [[configuration]] options that are relevant for these use case
 
 `output.libraryTarget` allows you to specify the type of output. I.e. CommonJs, AMD, for usage in a script tag or as UMD module.
 
-`output.library` allows you to optionally specify a name of your library.
+`output.library` allows you to optionally specify the name of your library.
 
 `externals` allows you to specify dependencies for your library that are not resolved by webpack, but become dependencies of the output. This means they are imported from the environment during runtime.
 
