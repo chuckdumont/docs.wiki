@@ -2,7 +2,7 @@ You developed a library and want to distribute it in compiled/bundled versions (
 
 ## configuration options
 
-webpack has three [[configuration]] options that are relevant for these use cases: `output.library`, `output.libraryTarget` and `externals`.
+Webpack has three [[configuration]] options that are relevant for these use cases: `output.library`, `output.libraryTarget` and `externals`.
 
 `output.libraryTarget` allows you to specify the type of output. I.e. CommonJs, AMD, for usage in a script tag or as UMD module.
 
@@ -12,7 +12,7 @@ webpack has three [[configuration]] options that are relevant for these use case
 
 ## Examples
 
-#### compile library for usage in a `<script>`-tag
+#### Compile library for usage in a `<script>`-tag
 
 * depends on `"jquery"`, but jquery should not be included in the bundle.
 * library should be available at `Foo` in the global context.
