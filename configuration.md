@@ -543,6 +543,8 @@ Check these fields in the `package.json` for suitable files.
 
 > Default: `["webpack", "browser", "web", "browserify", ["jam", "main"], "main"]`
 
+**Note**: This option has been changed to `resolve.mainFields` in webpack 2.
+
 ### `resolve.packageAlias`
 
 Check this field in the `package.json` for an object. Key-value-pairs are threaded as aliasing according to [this spec](https://github.com/defunctzombie/package-browser-field-spec)
