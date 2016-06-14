@@ -156,7 +156,7 @@ Merge small chunks that are lower than this min size (in chars). Size is approxi
 new webpack.optimize.OccurrenceOrderPlugin(preferEntry)
 ```
 
-Assign the module and chunk ids by occurrence count. Ids that are used often get lower (shorter) ids. This make ids predictable, reduces to total file size and is recommended.
+Assign the module and chunk ids by occurrence count. Ids that are used often get lower (shorter) ids. This make ids predictable, reduces total file size and is recommended.
 
 `preferEntry` (boolean) give entry chunks higher priority. This make entry chunks smaller but increases the overall size. (recommended)
 
