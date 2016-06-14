@@ -402,6 +402,9 @@ Generates a HTML5 Application Cache manifest
 
 Plugin which brings offline support into your project. It generates `ServiceWorker` based on output files and chosen update strategy. `AppCache` is used as a fallback when `ServiceWorker` is not available.
 
+### [`ImageminPlugin`](https://github.com/Klathmon/imagemin-webpack-plugin)[![npm](https://img.shields.io/npm/dm/imagemin-webpack-plugin.svg?style=flat-square)]()
+
+Compresses and optimizes your images using [`Imagemin`](https://github.com/imagemin/imagemin). Unlike [`image-webpack-loader`](https://github.com/tcoopman/image-webpack-loader) this will also optimize images from plugins like [`favicons-webpack-plugin`](https://github.com/jantimon/favicons-webpack-plugin).
 
 ## module styles
 
