@@ -143,6 +143,7 @@
 * [`style`](https://github.com/webpack/style-loader): Add exports of a module as style to DOM
 * [`isomorphic-style`](https://github.com/kriasoft/isomorphic-style-loader): Ad-hoc replacement to `style-loader` adding support of isomorphic apps and critical path CSS
 * [`css`](https://github.com/webpack/css-loader): Loads css file with resolved imports and returns css code
+* [`cess`](https://github.com/irom-io/cess-loader): Loads and compile cess file (css in es6 js) to css
 * [`less`](https://github.com/webpack/less-loader): Loads and compiles a less file
 * [`sass`](https://github.com/jtangelder/sass-loader): Loads and compiles a scss file
 * [`stylus`](https://github.com/shama/stylus-loader): Loads and compiles a stylus file
