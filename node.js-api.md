@@ -72,9 +72,9 @@ Returns `true` if there were warnings while compiling.
 
 ### `stats.toJson(options)`
 
-Return information as json object
+Return information as JSON object.
 
-You can specify the information by the `options` argument: (Boolean)
+You can specify the information you want to receive as JSON by setting these booleans within the `options` argument:
 
 `options.context` (string) context directory for request shortening
 
@@ -110,9 +110,9 @@ You can specify the information by the `options` argument: (Boolean)
 
 `options.assetsSort` (string) sort the assets by that field
 
-In `toJson` every flag defaults to `true` (except `chunkModules`). By default it's not sorted.
+Note: every option defaults to `true` (except `chunkModules`). By default it's not sorted.
 
-Here is an [example of the resulting JSON](https://github.com/webpack/analyse/blob/master/app/pages/upload/example.json).
+Here is an [example of the resulting JSON].(https://github.com/webpack/analyse/blob/master/app/pages/upload/example.json).
 
 > Note: If you want to extract the asset name for generating the HTML page, use the `assetsByChunkName` property, which contains an object mapping `chunkName` to asset name(s) (it's a string or an array of strings).
 
