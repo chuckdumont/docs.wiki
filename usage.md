@@ -198,13 +198,11 @@ In this example, we're going to tell webpack to run our source files through [Ba
     import cats from './cats';
     import $ from 'jquery';
 
-    $(function() {
-        $('<h1>Cats</h1>').appendTo('body');
-        const ul = $('<ul></ul>').appendTo('body');
-        for (const cat of cats) {
-            $('<li></li>').text(cat).appendTo(ul);
-        }
-    });
+    $('<h1>Cats</h1>').appendTo('body');
+    const ul = $('<ul></ul>').appendTo('body');
+    for (const cat of cats) {
+        $('<li></li>').text(cat).appendTo(ul);
+    }
     ```
 
 7. Bundle the modules using webpack:
@@ -216,8 +214,15 @@ In this example, we're going to tell webpack to run our source files through [Ba
 8. Add `index.html` so this app can be run:
 
     ```html
-    <!DOCTYPE html><body>
-    <script src="bin/app.bundle.js"></script>
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="utf-8">
+        </head>
+        <body>
+            <script src="bin/app.bundle.js" charset="utf-8"></script>
+        </body>
+    </html>
     ```
 
 When you open `index.html`, you should now see a list of cats!
