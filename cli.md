@@ -39,7 +39,7 @@ It will be mapped to the configuration options `output.path` and `output.filenam
 
 Many configuration options are mapped from CLI options. I. e. `--debug` maps to `debug: true`, or `--output-library-target` to `output.libraryTarget`.
 
-You see a list of all options, if you don't pass any option.
+You will see a list of all options if you don't pass any options.
 
 
 
@@ -47,7 +47,7 @@ You see a list of all options, if you don't pass any option.
 
 Some plugins are mapped to CLI options. I. e. `--define <string>=<string>` maps to the `DefinePlugin`.
 
-You see a list of all options, if you don't pass any option.
+You will see a list of all options if you don't pass any options.
 
 
 
@@ -115,7 +115,7 @@ Exclude modules in the output.
 
 ### Profiling
 
-If you wish to have a more in-depth idea of what is taking how long, you can use the `--profile` switch. This will cause WebPack to display more detailed timing informations. Combine this with the switches above to get a very detailed message and information set, which will contain the timings of your modules.
+If you wish to have a more in-depth idea of what is taking how long, you can use the `--profile` switch. This will cause WebPack to display more detailed timing information. Combine this with the switches above to get a very detailed message and information set, which will contain the timings of your modules.
 
 #### The timing "keys"
 
@@ -138,7 +138,7 @@ Enter watch mode, which rebuilds on file change.
 
 #### `watchOptions.aggregateTimeout`
 
-Delay the rebuilt after the first change. Value is a time in ms.
+Delay the rebuild after the first change. Value is time in ms.
 
 > Default: 300
 
