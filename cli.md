@@ -127,7 +127,7 @@ If you wish to have a more in-depth idea of what is taking how long, you can use
 
 ### Additional configuration options
 
-When using the CLI it's possible to have the following options in the configuration file. They passed in other ways when using the node.js API.
+When using the CLI it's possible to have the following options in the configuration file. They're passed in other ways when using the node.js API.
 
 
 
