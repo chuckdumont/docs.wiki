@@ -394,7 +394,7 @@ module: {
       // try to prefer "include" when possible
 
       // the "loader"
-      loader: "babel-loader"
+      loader: "babel-loader" // or babel because webpack adds the '-loader' automatically
     }
   ]
 }
