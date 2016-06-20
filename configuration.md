@@ -104,7 +104,7 @@ Specifies the name of each output file on disk. You must **not** specify an abso
   entry: './src/app.js',
   output: {
     filename: 'bundle.js',
-    path: './build'
+    path: __dirname + '/build'
   }
 }
 
