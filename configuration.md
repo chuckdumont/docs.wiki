@@ -104,11 +104,11 @@ Specifies the name of each output file on disk. You must **not** specify an abso
   entry: './src/app.js',
   output: {
     filename: 'bundle.js',
-    path: './built'
+    path: './build'
   }
 }
 
-// writes to disk: ./built/bundle.js
+// writes to disk: ./build/bundle.js
 ```
 
 **multiple entries**
