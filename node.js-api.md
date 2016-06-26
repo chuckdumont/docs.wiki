@@ -74,7 +74,19 @@ Returns `true` if there were warnings while compiling.
 
 Return information as JSON object.
 
-You can specify the information you want to receive as JSON by setting these booleans within the `options` argument:
+There are a few different logging levels, pass these as `options` (e.g. `stats.toJson("verbose")):
+
+`"none"` (or `false`) output nothing
+
+`"errors-only"` only output when errors happen
+
+`"minimal"` only output when errors or a new compilation happen
+
+`"normal"` (or `true`) standard output
+
+`"verbose"` output all the information webpack has
+
+For more granular control, pass an object that can have these booleans set:
 
 `options.context` (string) context directory for request shortening
 
@@ -109,8 +121,6 @@ You can specify the information you want to receive as JSON by setting these boo
 `options.chunksSort` (string) sort the chunks by that field
 
 `options.assetsSort` (string) sort the assets by that field
-
-Note: every option defaults to `true` (except `chunkModules`). By default it's not sorted.
 
 Here is an [example of the resulting JSON].(https://github.com/webpack/analyse/blob/master/app/pages/upload/example.json).
 
