@@ -122,7 +122,7 @@ For more granular control, pass an object that can have these booleans set:
 
 `options.assetsSort` (string) sort the assets by that field
 
-Here is an [example of the resulting JSON].(https://github.com/webpack/analyse/blob/master/app/pages/upload/example.json).
+Here is an [example of the resulting JSON](https://github.com/webpack/analyse/blob/master/app/pages/upload/example.json).
 
 > Note: If you want to extract the asset name for generating the HTML page, use the `assetsByChunkName` property, which contains an object mapping `chunkName` to asset name(s) (it's a string or an array of strings).
 
