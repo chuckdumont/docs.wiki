@@ -8,7 +8,7 @@ That's a simple but effective way to optimize your web app.
 
 As you already know (if you've read the remaining docs) webpack gives your modules and chunks ids to identify them. Webpack can vary the distribution of the ids to get the smallest id length for often used ids with a simple option:
 
-`--optimize-occurrence-order` resp. `new webpack.optimize.OccurrenceOrderPlugin()`
+`--optimize-occurrence-order` resp. `new webpack.optimize.OccurenceOrderPlugin()`
 
 The entry chunks have higher priority for file size.
 
