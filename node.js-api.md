@@ -98,7 +98,7 @@ For more granular control, pass an object that can have these booleans set:
 
 `options.assets` add assets information
 
-`options.chunks` add chunk information
+`options.chunks` add chunk information (setting this to `false` allows for a less verbose output)
 
 `options.chunkModules` add built modules information to chunk information
 
@@ -133,6 +133,21 @@ Returns a formatted string of the result.
 `options` are the same as `options` in `toJson`.
 
 `options.colors` With console colors
+
+This is an example of how `stats.toString` can be used:
+
+``` javascript
+var webpack = require("webpack");
+webpack({
+	// configuration
+}, function(err, stats) {
+        if (err) { throw new gutil.PluginError('webpack:build', err); }
+        gutil.log('[webpack:build]', stats.toString({
+            chunks: false, // Makes the build much quieter
+            colors: true
+        }));
+});
+```
 
 ## error handling
 
