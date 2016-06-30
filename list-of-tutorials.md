@@ -299,6 +299,9 @@ a collection of simple demos of Webpack
 
 This training kit has been developed to learn the basics of Webpack module bundler 
 
+### [WebPack For Single Page Project](https://github.com/huangshuwei/webpackForSPA)
+
+This this a simple single page project by webpack. Help you quickly start to learn webpack
 ---
 
 (Use the edit button at top right corner to add more)
