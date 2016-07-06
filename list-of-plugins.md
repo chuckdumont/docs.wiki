@@ -573,7 +573,7 @@ Adds SourceMaps for assets.
 
 `module` (defaults to `true`) When `false` loaders do not generate SourceMaps and the transformed code is used as source instead.
 
-`columns` (defaults to `true`) When `false` column mappings in SorceMaps are ignored and a faster SourceMap implementation is used.
+`columns` (defaults to `true`) When `false` column mappings in SourceMaps are ignored and a faster SourceMap implementation is used.
 
 `lineToLine` (an object `{test, include, exclude}` which is matched against modules) matched modules uses simple (faster) line to line source mappings.
 
