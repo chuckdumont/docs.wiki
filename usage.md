@@ -1,5 +1,5 @@
 
-# INSTALLATION = ;
+# INSTALLATION
 
 You can install webpack via npm:
 
