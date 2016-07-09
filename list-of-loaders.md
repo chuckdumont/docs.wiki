@@ -28,6 +28,7 @@
 * [`node`](https://github.com/webpack/node-loader): Loads `.node` files that are produced using node-gyp.
 * [`required`](https://www.npmjs.com/package/required-loader): Require a whole directory of trees in bulk. Require JS, Import CSS and imports stuff in it.
 * [`icons`](https://www.npmjs.com/package/icons-loader) Generates iconfont from .svg files (uses gulp-iconfont)
+* [`markup-inline`](https://www.npmjs.com/package/markup-inline-loader) Inline SVGs to HTML. It's very useful when applying icon font or applying CSS animation to SVG.
 * [`block-loader`](https://www.npmjs.com/package/block-loader) Generic loader for rewriting only parts of files, based on content start/end delimiters.
 * [`bundler-configuration`](https://www.npmjs.com/package/bundler-configuration-loader) Bundler configuration loader, a tool to include bundler configuration in the resulting build.
 * [`console`](https://github.com/eedrah/console-loader): Prints the resolved require of webpack to the console.
