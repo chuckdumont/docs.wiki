@@ -7,6 +7,7 @@
 * [`to-string`](https://github.com/gajus/to-string): Executes code as a module, casts output to a string and exports it
 * [`imports`](https://github.com/webpack/imports-loader): Imports stuff to the module
 * [`exports`](https://github.com/webpack/exports-loader): Exports stuff from the module
+* [`includes`]
 * [`expose`](https://github.com/webpack/expose-loader): Expose exports from a module to the global context
 * [`script`](https://github.com/webpack/script-loader): Executes a JavaScript file once in global context (like in script tag), requires are not parsed.
 * [`apply`](https://github.com/mogelbrod/apply-loader): Executes a exported JavaScript function, optionally with arguments, and exports its return value.
@@ -34,6 +35,7 @@
 * [`console`](https://github.com/eedrah/console-loader): Prints the resolved require of webpack to the console.
 * [`solc`](https://github.com/uzyn/solc-loader): Compiles Solidity code (`.sol`) and returns JavaScript objects with Application Binary Interface (ABI) and bytecode ready for deployment to Ethereum.
 * [`web3`](https://github.com/uzyn/web3-loader): Deploys Ethereum VM bytecode and returns ready-to-use JS instances of deployed smart contracts. Also returns initialized Web3 object.
+* [`includes`](https://github.com/hujinglin/includes-loader): Loader any text file and support nested includes
 
 ## packaging
 
