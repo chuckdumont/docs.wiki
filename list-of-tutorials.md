@@ -14,6 +14,10 @@
 
 ## Articles
 
+### [A Comprehensive Introduction to Webpack, the Module Bundler](http://www.theodo.fr/blog/2016/07/a-comprehensive-introduction-to-webpack-the-module-bundler/)
+
+2016-07-11 @bernardstanislas
+
 ### [webpack 실전 가이드](http://hyunseob.github.io/2016/04/03/webpack-practical-guide/)
 
 2016-04-03 @HyunSeob
