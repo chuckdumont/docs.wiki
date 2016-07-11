@@ -7,7 +7,6 @@
 * [`to-string`](https://github.com/gajus/to-string): Executes code as a module, casts output to a string and exports it
 * [`imports`](https://github.com/webpack/imports-loader): Imports stuff to the module
 * [`exports`](https://github.com/webpack/exports-loader): Exports stuff from the module
-* [`includes`]
 * [`expose`](https://github.com/webpack/expose-loader): Expose exports from a module to the global context
 * [`script`](https://github.com/webpack/script-loader): Executes a JavaScript file once in global context (like in script tag), requires are not parsed.
 * [`apply`](https://github.com/mogelbrod/apply-loader): Executes a exported JavaScript function, optionally with arguments, and exports its return value.
