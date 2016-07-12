@@ -9,7 +9,7 @@
 * Removed deprecated argument configs (except with one argument shortcut if possible)
 * loaders now match resourcePath instead of resource with query
 * webpack config can return a Promise
-* -p sets NODE_ENV = “production”
+* -p sets NODE_ENV = "production"
 * the uglifyjs plugin no longer minimize other assets
 * there is the LoaderOptionsPlugin now
 * webpackfile.js is now also supported
