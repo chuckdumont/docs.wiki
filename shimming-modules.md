@@ -149,7 +149,7 @@ Another Example:
 
 ```
 
-By making Jquery available as a global namespace in our file containing Jquery code or the root file, it's available to use Jquery everywhere in your project. This works very well if you plan to implement Bootstrap in your Webpack project. 
+By making Jquery available as a global namespace in our file containing Jquery code or the root file, you can use Jquery everywhere in your project. This works very well if you plan to implement Bootstrap(boot up the project) in your Webpack project.
 
 **Note:** Using too much global name-spacing will make your app less efficient. If you are planning to use a lot of global namespaces, consider implementing something like [Babel runtime](http://babeljs.io/docs/plugins/transform-runtime/) to your project. 
 
