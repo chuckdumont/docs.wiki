@@ -14,7 +14,7 @@
 
 ## Articles
 
-### [A Comprehensive Introduction to Webpack, the Module Bundler](http://www.theodo.fr/blog/2016/07/a-comprehensive-introduction-to-webpack-the-module-bundler/)
+### [A Comprehensive Introduction to Webpack, the Module Bundler](http://www.theodo.fr/blog/2016/07/a-comprehensive-introduction-to-webpack-the-module-bundler?utm_source=webpack_official_documentation)
 
 2016-07-11 @bernardstanislas
 
