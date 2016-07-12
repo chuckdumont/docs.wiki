@@ -32,6 +32,8 @@ Verify that webpack is not being notified of changes by running with the --progr
 webpack --watch --progress
 ```
 
+> can't not be reproduced, might be useless
+
 ### Not enough watchers
 
 Verify that if you have enough available watchers in your system. If this value is too low, the file watcher in Webpack won't recognize the changes:
