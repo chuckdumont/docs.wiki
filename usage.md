@@ -27,7 +27,7 @@ Let’s create some modules in JavaScript, using the CommonJs syntax:
     cats = require('./cats.js');
     console.log(cats);
 
-The “entry point” is where your application will start, and where webpack will start tracking dependencies between modules.
+The "entry point" is where your application will start, and where webpack will start tracking dependencies between modules.
 
 
 ## webpack in 5 seconds
@@ -50,11 +50,11 @@ You can also use the bundle in the browser.
 
 # GETTING SERIOUS
 
-webpack is a very flexible module bundler. It offers a lot of advanced features, but not all features are exposed via the command-line interface. To gain full access to webpack’s flexibility, we need to create a “configuration file.”
+webpack is a very flexible module bundler. It offers a lot of advanced features, but not all features are exposed via the command-line interface. To gain full access to webpack’s flexibility, we need to create a "configuration file".
 
 ## Project structure
 
-In real-world webpack projects, we’ll separate the source files from the bundled files by organizing them in folders. For this example, we’ll put the source files in __src__, and bundled files in __bin__.
+In real-world webpack projects, we’ll separate the source files from the bundled files by organizing them in folders. For example, we’ll put the source files in __src__, and bundled files in __bin__.
 
 Our final project structure will look like this:
 
@@ -104,7 +104,7 @@ As your project grows and your configuration becomes more complex, it becomes un
     };
     ```
 
-    > A webpack configuration file is a Node-style module. So you can run any kind of code here, as long as a configuration object is exported out of this module.
+    > A webpack configuration file is a CommonJS-style module. So you can run any kind of code here, as long as a configuration object is exported out of this module.
 
 2. With the configuration file in place, you can now simply run webpack like this:
 
@@ -126,9 +126,9 @@ As your project grows and your configuration becomes more complex, it becomes un
 
 ## Using loaders
 
-webpack only supports JavaScript modules natively, but most people will be using a transpiler for ES2015, CoffeeScript, TypeScript, etc. They can be used in webpack by using “[loaders](https://webpack.github.io/docs/using-loaders.html "Using Loaders").”
+webpack only supports JavaScript modules natively, but most people will be using a transpiler for ES2015, CoffeeScript, TypeScript, etc. They can be used in webpack by using [loaders](https://webpack.github.io/docs/using-loaders.html "Using Loaders").
 
-Loaders are special modules webpack uses to ‘load’ other modules (written in another language) into JavaScript (that webpack understands). For example, [`babel-loader`](https://github.com/babel/babel-loader) uses Babel to load ES2015 files.
+Loaders are special modules webpack uses to 'load' other modules (written in another language) into JavaScript (that webpack understands). For example, [`babel-loader`](https://github.com/babel/babel-loader) uses Babel to load ES2015 files.
 
 <p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/babel-loader.png" width="700" /></p>
 
@@ -136,7 +136,7 @@ Loaders are special modules webpack uses to ‘load’ other modules (written in
 
 <p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/json-loader.png" width="700" /></p>
 
-Loaders can be chained, and sometimes you need to chain loaders together. For example, [`yaml-loader`](https://github.com/okonet/yaml-loader) only converts YAML into JSON. Therefore, you need to chain it into `json-loader` so that it can be used.
+Loaders can be chained, and sometimes you need to chain loaders together. For example, [`yaml-loader`](https://github.com/okonet/yaml-loader) only converts YAML into JSON. Therefore, you need to chain it with `json-loader` so that it can be used.
 
 <p align="center"><img src="https://dtinth.github.io/webpack-docs-images/usage/yaml-loader.png" width="700" /></p>
 
@@ -211,7 +211,7 @@ In this example, we're going to tell webpack to run our source files through [Ba
     webpack
     ```
 
-8. Add `index.html` so this app can be run:
+8. Add `index.html` so this app can be run in browser:
 
     ```html
     <!DOCTYPE html>
