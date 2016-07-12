@@ -176,13 +176,39 @@ new webpack.optimize.UglifyJsPlugin({
 })
 ```
 
+UglifyJS options:
+
+* `compress` (`boolean|object`): options for UglifyJS compression, which is enabled by default - see the [`Compressor` source](https://github.com/mishoo/UglifyJS2/blob/master/lib/compress.js) for options and defaults.
+
+  Use `compress: false` to explicitly disable compression.
+
+* `mangle` (`boolean|object`): options for UglifyJS variable name mangling, which is enabled by default - see [`_default_mangler_options` in UglifyJS' source](https://github.com/mishoo/UglifyJS2/blob/master/lib/scope.js) for options and defaults.
+
+  Use `mangle: false` to explicitly disable mangling.
+
+* `mangle.props` (`boolean|object`): passing `true` or an object enables and provides options for UglifyJS property mangling - see [UglifyJS documentation for `mangleProperties`](https://github.com/mishoo/UglifyJS2#mangleproperties-options) for options.
+
+  **Note:** the UglifyJS docs warn that [you will probably break your source if you use property mangling](https://github.com/mishoo/UglifyJS2#mangling-property-names---mangle-props), so if you aren't sure why you'd need this feature, you most likely shouldn't be using it!
+
+* `output`: an object providing options for UglifyJS' `OutputStream` - see the [`OutputStream` source](https://github.com/mishoo/UglifyJS2/blob/master/lib/output.js) for options and defaults.
+
 Additional options:
 
-`sourceMap` The plugin uses SourceMaps to map error message locations to modules. This slows down the compilation. (default `true`)
+* `beautify` (`boolean`): set to `true` to enable UglifyJS output beautification.
 
-`test`, `include`, `exclude` RegExp or array of RegExps to filter processed files (default `test: /\.js($|\?)/i`)
+   If `beautify` config is also provided in an `output` object, it will override this configuration.
 
-Mangling names configuration
+* `comments` (`boolean|RegExp|function(astNode, comment) -> boolean`): configure preservation of comments in output.
+
+   Defaults to preserving comments containing `/!**`, `@preserve` or `@license`.
+
+   If `comments` config is also provided in an `output` object, it will override this configuration.
+
+* `sourceMap` (`boolean`): use SourceMaps to map error message locations to modules. This slows down the compilation. (default: `true`)
+
+* `test`, `include`, `exclude` (`RegExp|Array<RegExp>`): configure filtering of processed files (default: `test: /\.js($|\?)/i`)
+
+**Mangling names configuration**
 
 A specific configuration is about mangling variable names. By default the mangle option is on. But you can configure the plugin to avoid mangling specific variable names by passing an except list:
 
@@ -194,7 +220,7 @@ new webpack.optimize.UglifyJsPlugin({
 })
 ```
 
-With this the plugin will not mangle any occurrence of '$super', '$', 'exports' or 'require'.
+With this the plugin will not mangle any occurrence of `$super`, `$`, `exports` or `require`.
  
 ### [`ngAnnotatePlugin`](https://github.com/jeffling/ng-annotate-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ng-annotate-webpack-plugin.svg?style=flat-square)]()
 ``` javascript
