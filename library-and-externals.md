@@ -50,7 +50,7 @@ Resulting bundle:
 
 ``` javascript
 var Foo = (/* ... webpack bootstrap ... */
-({
+{
 	0: function(...) {
 		var jQuery = require(1);
 		/* ... */
@@ -64,7 +64,7 @@ var Foo = (/* ... webpack bootstrap ... */
 
 ## Applications and externals
 
-You can also use the `externals` option to import an existing API into applications. For example, if you want to use jQuery from a CDN via a separate `<script>` tag while still explicitly declaring it as a dependancy via `require("jquery")`, you would specify it as external like so: `{ externals: { jquery: "jQuery" } }`.
+You can also use the `externals` option to import an existing API into applications. For example, if you want to use jQuery from a CDN via a separate `<script>` tag while still explicitly declaring it as a dependency via `require("jquery")`, you would specify it as external like so: `{ externals: { jquery: "jQuery" } }`.
 
 ## Resolving and externals
 
