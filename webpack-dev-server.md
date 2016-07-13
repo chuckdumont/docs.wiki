@@ -157,6 +157,18 @@ proxy: {
     secure: false
   }
 }
+
+// In webpack.config.js
+{
+  devServer: {
+    proxy: {
+      '/some/path*': {
+        target: 'https://other-server.example.com',
+        secure: false
+      }
+    }
+  }
+}
 ```
 
 See the [node-http-proxy Options documentation](https://github.com/nodejitsu/node-http-proxy#options) for available configuration.
