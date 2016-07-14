@@ -27,7 +27,7 @@ Example:
 }
 ```
 
-The context module also contains a bit runtime logic to access the map.
+The context module also contains some runtime logic to access the map.
 
 ## dynamic require rewriting
 
