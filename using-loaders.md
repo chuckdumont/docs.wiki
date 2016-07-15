@@ -89,7 +89,7 @@ You can bind loaders to a RegExp via configuration:
 ``` javascript
 {
 	module: {
-		loader: [
+		loaders: [
 			{ test: /\.jade$/, loader: "jade" },
 			// => "jade" loader is used for ".jade" files
 
