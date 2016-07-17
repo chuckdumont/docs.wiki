@@ -463,7 +463,7 @@ Define free variables. Useful for having development builds with debug logging o
 
 Example:
 
-```
+``` javascript
 new webpack.DefinePlugin({
 	VERSION: JSON.stringify("5fa3b9"),
 	BROWSER_SUPPORTS_HTML5: true,
