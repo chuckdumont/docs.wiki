@@ -204,3 +204,4 @@
 * [`htmlhint`](https://github.com/mattlewis92/htmlhint-loader): PreLoader for linting HTML using [htmlhint-loader](https://github.com/mattlewis92/htmlhint-loader).
 * [`documentation`](https://github.com/domjtalbot/documentation-loader): Javascript documentation with [DocumentationJS](https://github.com/documentationjs/documentation) 
 * [`sassdoc`](https://github.com/domjtalbot/sassdoc-loader): Scss documentation with [SassDoc](https://github.com/SassDoc/sassdoc) 
+* [`performance-loader`](https://github.com/maxkostow/performance-loader): profile module performance
