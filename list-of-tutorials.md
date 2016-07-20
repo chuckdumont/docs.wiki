@@ -14,6 +14,10 @@
 
 ## Articles
 
+### [Webpack & Babel 3가지 셋업 방법](http://bglee.me/posts/2016/webpack-babel/)
+
+2016-07-21 @deptno
+
 ### [A Comprehensive Introduction to Webpack, the Module Bundler](http://www.theodo.fr/blog/2016/07/a-comprehensive-introduction-to-webpack-the-module-bundler?utm_source=webpack_official_documentation)
 
 2016-07-11 @bernardstanislas
