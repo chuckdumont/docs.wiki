@@ -14,7 +14,7 @@
 
 ## Articles
 
-### [Webpack & Babel 3가지 셋업 방법](http://bglee.me/posts/2016/webpack-babel/)
+### [Webpack & Babel 3가지 설정 방법](http://bglee.me/posts/2016/webpack-babel/)
 
 2016-07-21 @deptno
 
