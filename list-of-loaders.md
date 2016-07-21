@@ -54,7 +54,8 @@
 * [`base64-image`](https://www.npmjs.com/package/base64-image-loader): Load image as base64 string src
 * [`responsive`](https://github.com/herrstucki/responsive-loader): Create multiple resized images for use with `srcset` and CSS media queries
 * [`svgo`](https://github.com/pozadi/svgo-loader): Compresses SVG images using [svgo](https://github.com/svg/svgo) library
-* [`svg-sprite`](https://github.com/kisenka/webpack-svg-sprite-loader): Like style-loader but for SVG: it creates a single SVG sprite from a set of images, appends it to DOM and returns relative `symbol` url to be used with svg's `<use>`.
+* [`svg-sprite`](https://github.com/kisenka/svg-sprite-loader): Like style-loader but for SVG: it creates a single SVG sprite from a set of images, appends it to DOM and returns relative `symbol` url to be used with svg's `<use>`.
+* [`svg-fill`](https://github.com/kisenka/svg-fill-loader): Changes colors in SVG images. Useful when you embed SVG in CSS as background image and don't want to produce tons of identical files which only differ in their `fill` attributes.
 * [`line-art`](https://github.com/tptee/line-art-loader): Inlines SVG files, converting all of its nodes to paths. Useful for line art animations in React components.
 * [`baggage`](https://github.com/deepsweet/baggage-loader): Automatically require any resources related to the required one
 * [`polymer`](https://github.com/JonDum/polymer-loader): Process HTML & CSS with preprocessor of choice and `require()` Web Components like first-class modules.
