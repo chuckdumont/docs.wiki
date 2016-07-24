@@ -388,7 +388,7 @@ Depending on the config option `node.__dirname`:
 * `mock`: equal "/"
 * `true`: [node.js __dirname](http://nodejs.org/api/globals.html#globals_dirname)
 
-If used inside a expression that is parsed by the Parser, the config option is threaded as `true`.
+If used inside a expression that is parsed by the Parser, the config option is treated as `true`.
 
 Style: node.js (for compatibility!)
 
@@ -402,7 +402,7 @@ Depending on the config option `node.__filename`:
 * `mock`: equal "/index.js"
 * `true`: [node.js __filename](http://nodejs.org/api/globals.html#globals_filename)
 
-If used inside a expression that is parsed by the Parser, the config option is threaded as `true`.
+If used inside a expression that is parsed by the Parser, the config option is treated as `true`.
 
 Style: node.js (for compatibility!)
 
