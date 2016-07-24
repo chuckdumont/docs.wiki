@@ -547,7 +547,7 @@ Check these fields in the `package.json` for suitable files.
 
 ### `resolve.packageAlias`
 
-Check this field in the `package.json` for an object. Key-value-pairs are threaded as aliasing according to [this spec](https://github.com/defunctzombie/package-browser-field-spec)
+Check this field in the `package.json` for an object. Key-value-pairs are treated as aliasing according to [this spec](https://github.com/defunctzombie/package-browser-field-spec)
 
 > Not set by default
 
