@@ -465,6 +465,7 @@ Example:
 
 ``` javascript
 new webpack.DefinePlugin({
+	PRODUCTION: JSON.stringify(true),
 	VERSION: JSON.stringify("5fa3b9"),
 	BROWSER_SUPPORTS_HTML5: true,
 	TWO: "1+1",
@@ -489,17 +490,17 @@ The values will be inlined into the code which allows a minification pass to rem
 Example: 
 
 ``` javascript
-if(DEBUG)
+if (!PRODUCTION)
 	console.log('Debug info')
-if(PRODUCTION)
+if (PRODUCTION)
 	console.log('Production log')
 ````` 
 After passing through webpack with no minification results in:
 
 ``` javascript
-if(false)
+if (!true)
 	console.log('Debug info')
-if(true)
+if (true)
 	console.log('Production log')
 ````` 
 
