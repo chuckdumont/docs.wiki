@@ -22,10 +22,7 @@ webpack({
 
 ### multiple configurations
 
-In both cases you can also use an array of configurations, which are processed in parallel. They share filesystem cache and watchers so this is more efficent than calling webpack multiple times.
-
-
-
+In both cases you can also use an array of configurations, which are processed in parallel. They share filesystem cache and watchers so this is more efficient than calling webpack multiple times.
 
 
 # configuration object content
@@ -92,14 +89,14 @@ If you pass an object: Multiple entry bundles are created. The key is the chunk 
 
 Options affecting the output of the compilation. `output` options tell Webpack how to write the compiled files to disk. Note, that while there can be multiple `entry` points, only one `output` configuration is specified.
 
-If you use any hashing (`[hash]` or `[chunkhash]`) make sure to have a consistent ordering of modules. Use the `OccurrenceOrderPlugin` or `recordsPath`.
+If you use any hashing (`[hash]` or `[chunkhash]`), make sure to have a consistent ordering of modules. Use the `OccurrenceOrderPlugin` or `recordsPath`.
 
 ### `output.filename`
 
-Specifies the name of each output file on disk. You must **not** specify an absolute path here! The `output.path` option determines the location on disk the files are written to, `filename` is used solely for naming the individual files.
+Specifies the name of each output file on disk. You must **not** specify an absolute path here! The `output.path` option determines the location on disk the files are written. `filename` is used solely for naming the individual files.
 
 **single entry**
-```javascript
+``` javascript
 {
   entry: './src/app.js',
   output: {
@@ -113,7 +110,7 @@ Specifies the name of each output file on disk. You must **not** specify an abso
 
 **multiple entries**
 
-If your configuration creates more than a single "chunk" (as with multiple entry points or when using plugins like CommonsChunkPlugin), you should use substitutions below to ensure that each file has a unique name.
+If your configuration creates more than a single "chunk" (as with multiple entry points or when using plugins like CommonsChunkPlugin), you should use substitutions to ensure that each file has a unique name.
 
 `[name]` is replaced by the name of the chunk.
 
@@ -121,7 +118,7 @@ If your configuration creates more than a single "chunk" (as with multiple entry
 
 `[chunkhash]` is replaced by the hash of the chunk.
 
-```javascript
+``` javascript
 {
   entry: {
     app: './src/app.js',
@@ -138,7 +135,7 @@ If your configuration creates more than a single "chunk" (as with multiple entry
 
 ### `output.path`
 
-The output directory as **absolute path** (required).
+The output directory as an **absolute path** (required).
 
 `[hash]` is replaced by the hash of the compilation.
 
@@ -158,7 +155,7 @@ output: {
 ```
 
 **index.html**
-```html
+``` html
 <head>
   <link href="/assets/spinner.gif"/>
 </head>
@@ -166,18 +163,17 @@ output: {
 And a more complicated example of using a CDN and hashes for assets.
 
 **config.js**
-```javascript
 
+``` javascript
 output: {
 	path: "/home/proj/cdn/assets/[hash]",
 	publicPath: "http://cdn.example.com/assets/[hash]/"
 }
 ```
 
-**Note:** In cases when the eventual `publicPath` of output files isn't known at compile time, it can be left blank and set dynamically at runtime in the entry point file.
-If you don't know the `publicPath` while compiling you can omit it and set `__webpack_public_path__` on your entry point.
+**Note:** In cases when the eventual `publicPath` of output files isn't known at compile time, it can be left blank and set dynamically at runtime in the entry point file. If you don't know the `publicPath` while compiling, you can omit it and set `__webpack_public_path__` on your entry point.
 
-```javascript
+``` javascript
  __webpack_public_path__ = myRuntimePublicPath
 
 // rest of your application entry
@@ -185,7 +181,7 @@ If you don't know the `publicPath` while compiling you can omit it and set `__we
 
 ### `output.chunkFilename`
 
-The filename of non-entry chunks as relative path inside the `output.path` directory.
+The filename of non-entry chunks as a relative path inside the `output.path` directory.
 
 `[id]` is replaced by the id of the chunk.
 
@@ -243,13 +239,13 @@ The function will accept an `info` object parameter which exposes the following 
 
 ### `output.devtoolFallbackModuleFilenameTemplate`
 
-Similar to `output.devtoolModuleFilenameTemplate`, but used in the case of duplicate module identifiers.
+Similar to `output.devtoolModuleFilenameTemplate` but used in the case of duplicate module identifiers.
 
 > Default: `"webpack:///[resourcePath]?[hash]"`
 
 ### `output.devtoolLineToLine`
 
-Enable line to line mapped mode for all/specified modules. Line to line mapped mode uses a simple SourceMap where each line of the generated source is mapped to the same line of the original source. It's a performance optimization. Only use it if your performance needs to be better and you are sure that input lines match which generated lines.
+Enable line-to-line mapped mode for all/specified modules. Line-to-line mapped mode uses a simple SourceMap where each line of the generated source is mapped to the same line of the original source. It's a performance optimization. Only use it if your performance needs to be better and you are sure that input lines match which generated lines.
 
 `true` enables it for all modules (not recommended)
 
@@ -279,7 +275,7 @@ The filename of the Hot Update Main File. It is inside the `output.path` directo
 
 The JSONP function used by webpack for asnyc loading of chunks.
 
-A shorter function may reduce the filesize a bit. Use different identifier, when having multiple webpack instances on a single page.
+A shorter function may reduce the filesize a bit. Use a different identifier when having multiple webpack instances on a single page.
 
 > Default: `"webpackJsonp"`
 
@@ -303,7 +299,7 @@ Do not use this in production.
 
 If set, export the bundle as library. `output.library` is the name.
 
-Use this, if you are writing a library and want to publish it as single file.
+Use this if you are writing a library and want to publish it as single file.
 
 ### `output.libraryTarget`
 
@@ -373,11 +369,11 @@ A condition may be a `RegExp` (tested against absolute path), a `string` contain
 
 See more: [[loaders]]
 
-*IMPORTANT*: The loaders here are resolved *relative to the resource* which they are applied to. This means they are not resolved relative to the configuration file. If you have loaders installed from npm and your `node_modules` folder is not in a parent folder of all source files, webpack cannot find the loader. You need to add the `node_modules` folder as absolute path to the `resolveLoader.root` option. (`resolveLoader: { root: path.join(__dirname, "node_modules") }`)
+*IMPORTANT*: The loaders here are resolved *relative to the resource* which they are applied to. This means they are not resolved relative to the configuration file. If you have loaders installed from npm and your `node_modules` folder is not in a parent folder of all source files, webpack cannot find the loader. You need to add the `node_modules` folder as an absolute path to the `resolveLoader.root` option. (`resolveLoader: { root: path.join(__dirname, "node_modules") }`)
 
 Example:
 
-``` js
+``` javascript
 module: {
   loaders: [
     {
@@ -414,13 +410,13 @@ It's matched against the full resolved request.
 
 This can boost the performance when ignoring big libraries.
 
-The files are expected to have no call to `require`, `define` or similar. They are allowed to use `exports` and `module.exports`.
+The files are expected to have no call to `require`, `define`, or similar. They are allowed to use `exports` and `module.exports`.
 
 ### automatically created contexts defaults `module.xxxContextXxx`
 
 There are multiple options to configure the defaults for an automatically created context. We differentiate three types of automatically created contexts:
 
-* `exprContext`: An expression as dependency (i. e. `require(expr)`)
+* `exprContext`: An expression as a dependency (i. e. `require(expr)`)
 * `wrappedContext`: An expression plus pre- and/or suffixed string (i. e. `require("./templates/" + expr)`)
 * `unknownContext`: Any other unparsable usage of `require` (i. e. `require`)
 
@@ -439,7 +435,7 @@ All options and defaults:
 
 `wrappedContextRegExp = /.*/`, `wrappedContextRecursive = true`, `wrappedContextCritical = false`
 
-> Note: `module.wrappedContextRegExp` only refers to the middle part of the full RegExp. The remaining is generated from prefix and surfix.
+> Note: `module.wrappedContextRegExp` only refers to the middle part of the full RegExp. The remaining is generated from prefix and suffix.
 
 Example:
 
@@ -470,7 +466,7 @@ Options affecting the resolving of modules.
 
 Replace modules with other modules or paths.
 
-Expected an object with keys being module names. The value is the new path. It's similar to a replace but a bit more clever. If the the key ends with `$` only the exact match (without the `$`) will be replaced.
+Expects an object with keys being module names. The value is the new path. It's similar to a replace but a bit more clever. If the key ends with `$` only the exact match (without the `$`) will be replaced.
 
 If the value is a relative path it will be relative to the file containing the require.
 
@@ -505,7 +501,7 @@ The directory (**absolute path**) that contains your modules. May also be an arr
 
 Example:
 
-```javascript
+``` javascript
 var path = require('path');
 
 // ...
@@ -590,7 +586,7 @@ It describes alternatives for the module name that are tried.
 
 Specify dependencies that shouldn't be resolved by webpack, but should become dependencies of the resulting bundle. The kind of the dependency depends on `output.libraryTarget`.
 
-As value an object, a string, a function, a RegExp and an array is accepted.
+As value an object, a string, a function, a RegExp, and an array is accepted.
 
 * string: An exact matched dependency becomes external. The same string is used as external dependency.
 * object: If an dependency matches exactly a property of the object, the property value is used as dependency. The property value may contain a dependency type prefixed and separated with a space. If the property value is `true` the property name is used instead. If the property value is `false` the externals test is aborted and the dependency is not external. See example below.
@@ -791,11 +787,11 @@ Custom values available in the loader context.
 
 ## `recordsPath`, `recordsInputPath`, `recordsOutputPath`
 
-Store/Load compiler state from/to a json file. This will result in persistent ids of modules and chunks.
+Store/Load compiler state from/to a json file. This will result in persistent IDs of modules and chunks.
 
 An **absolute path** is expected. `recordsPath` is used for `recordsInputPath` and `recordsOutputPath` if they left undefined.
 
-This is required, when using Hot Code Replacement between multiple calls to the compiler.
+This is required when using Hot Code Replacement between multiple calls to the compiler.
 
 
 
