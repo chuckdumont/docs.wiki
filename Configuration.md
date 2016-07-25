@@ -404,7 +404,7 @@ An array of applied pre and post loaders.
 
 ### `module.noParse`
 
-A RegExp or an array of RegExps. Don't parse files matching.
+Don't parse files matching a RegExp or an array of RegExps.
 
 It's matched against the full resolved request.
 
