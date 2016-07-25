@@ -100,10 +100,10 @@
 * [`html`](https://github.com/webpack/html-loader): Exports HTML as string, require references to static resources.
 * [`dom`](https://github.com/Wizcorp/dom-loader): Exports HTML in a DOM element container.
 * [`riot`](https://github.com/esnunes/riotjs-loader): Load RiotJS tags and convert them to javascript.
-* [`jade`](https://github.com/webpack/jade-loader): Loads jade template and returns a function
-* [`jade-html`](https://github.com/bline/jade-html-loader): Loads jade template and returns generated HTML
-* [`jade-react`](https://github.com/halhenke/jade-react-loader): Uses jade templates for React rendering instead of JSX
-* [`virtual-jade`](https://github.com/tdumitrescu/virtual-jade-loader): Use jade templates to produce [`virtual-dom`](https://github.com/Matt-Esch/virtual-dom) hyperscript output
+* [`pug`](https://github.com/pugjs/pug-loader): Loads Pug/Jade template and returns a function
+* [`jade-html`](https://github.com/bline/jade-html-loader): Loads Jade template and returns generated HTML
+* [`jade-react`](https://github.com/halhenke/jade-react-loader): Uses Jade templates for React rendering instead of JSX
+* [`virtual-jade`](https://github.com/tdumitrescu/virtual-jade-loader): Use Jade templates to produce [`virtual-dom`](https://github.com/Matt-Esch/virtual-dom) hyperscript output
 * [`template-html`](https://github.com/jtangelder/template-html-loader): Loads any template with consolidate.js and returns generated HTML
 * [`handlebars`](https://github.com/altano/handlebars-loader): Loads handlebars template and returns a function
 * [`handlebars-template-loader`](https://github.com/emaphp/handlebars-template-loader): Loads handlebars template and returns a function (alternative)
