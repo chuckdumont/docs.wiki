@@ -32,7 +32,7 @@ Examples:
 
 ## [[plugin | list of plugins]] `ProvidePlugin`
 
-This plugin makes a module available as variable in every module. The module is required only if you use the variable.
+This plugin makes a module available as a variable in every module. The module is required only if you use the variable.
 
 Example: Make `$` and `jQuery` available in every module without writing `require("jquery")`.
 
