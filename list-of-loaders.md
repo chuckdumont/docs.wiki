@@ -116,6 +116,7 @@
 * [`ejs-html`](https://github.com/akim-mcmath/ejs-html-loader): Loads [EJS](http://ejs.co/) templates and returns generated HTML.
 * [`mustache`](https://github.com/deepsweet/mustache-loader): Pre-compiles Mustache templates with [Hogan.js](https://github.com/twitter/hogan.js) and returns a function
 * [`yaml`](https://github.com/okonet/yaml-loader): Converts YAML to JSON
+* [`yml`](https://github.com/nkt/yml-loader): Converts YAML to JavaScript object
 * [`react-markdown`](https://github.com/javiercf/react-markdown-loader): Compiles Markdown to a React Component using the markdown-parse parser
 * [`front-matter`](https://github.com/elliottsj/front-matter-loader): Extracts YAML frontmatter
 * [`markdown`](https://github.com/peerigon/markdown-loader): Compiles Markdown to HTML
