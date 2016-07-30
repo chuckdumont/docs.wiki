@@ -248,7 +248,7 @@ Usually you'll want to do some additional processing of the bundle in your workf
 			loaders: [{
 				test: /\.jsx?$/,
 				exclude: /node_modules/,
-				loader: 'babel',
+				loader: 'babel-loader',
 			}]
 		},
 		plugins: [
