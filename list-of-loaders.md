@@ -12,7 +12,7 @@
 * [`apply`](https://github.com/mogelbrod/apply-loader): Executes a exported JavaScript function, optionally with arguments, and exports its return value.
 * [`callback`](https://github.com/Kreozot/callback-loader): Parses your JS, calls specified functions (which you implement in webpack context) and replaces them with the results
 * [`if-loader`](https://github.com/friskfly/if-loader): This is a preprocesser for the webpack module bundler. It support the `if` directive,similar to C `#ifdef` .
-* [`ifdef-loader`](https://github.com/nippur72/ifdef-loader): Preprocessor for JavaScript or TypeScript files that allows conditional compilation via `// #if` and `// #endif`.
+* [`ifdef-loader`](https://github.com/nippur72/ifdef-loader): Preprocessor for .js/.ts files that allows conditional compilation via `// #if` and `// #endif`, while preserving sourcemaps. 
 * [`source-map`](https://github.com/webpack/source-map-loader): Extract `sourceMappingURL` comments from modules and offer it to webpack
 * [`checksum`](https://github.com/naturalatlas/checksum-loader): Computes the checksum of a file
 * [`null`](https://github.com/webpack/null-loader): Emits an empty module.
