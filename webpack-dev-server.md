@@ -349,6 +349,20 @@ If you are using the HTML5 history API you probably need to serve your `index.ht
       index: '/foo-app/'
     }
 
+Using rewrites, it is also possible to use this feature to serve static pages:
+
+```js
+historyApiFallback: {
+    rewrites: [
+        // shows views/landing.html as the landing page
+        { from: /^\/$/, to: '/views/landing.html' },
+        // shows views/subpage.html for all routes starting with /subpage
+        { from: /^\/subpage/, to: '/views/subpage.html' },
+        // shows views/404.html on all other pages
+        { from: /./, to: '/views/404.html' },
+    ],
+},
+```
 
 ## Combining with an existing server
 
