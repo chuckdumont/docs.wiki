@@ -37,7 +37,7 @@ You can use webpack with karma. Add [`"webpack"` as preprocessor](https://github
 
 ### CommonJs only
 
-If you write your web app only in CommonJs and don't use loaders or other webpack-specific features, you can test it in node.js. Just use a node.js testing framework, i. e. [mocha](http://visionmedia.github.io/mocha/).
+If you write your web app only in CommonJs and don't use loaders or other webpack-specific features, you can test it in node.js. Just use a node.js testing framework, i. e. [mocha](https://mochajs.org/).
 
 ``` sh
 mocha test/*
