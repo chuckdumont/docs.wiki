@@ -110,9 +110,9 @@ You'll get these output files:
 * `about.js` `about.css`
 * `1.js` `2.js` (contain embedded styles)
 
-## all styles in separate css output file
+## All Styles in a Separate CSS Output File
 
-To use the second mode you just need to set the option `allChunks` to `true`:
+To use this mode, set the option `allChunks` to `true`:
 
 ``` javascript
 // ...
@@ -134,9 +134,9 @@ You'll get these output files:
 * `1.js` `2.js` (don't contain embedded styles)
 * `style.css`
 
-## styles in commons chunk
+## Styles in Commons Chunk
 
-You can use a separate css file in combination with the CommonsChunkPlugin. In this case a css file for the commons chunk is emitted too.
+You can use a separate CSS file in combination with the CommonsChunkPlugin. In this case a CSS file for the commons chunk is emitted too.
 
 ``` javascript
 // ...
