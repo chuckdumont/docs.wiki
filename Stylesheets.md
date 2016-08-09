@@ -1,18 +1,18 @@
-# embedded stylesheets
+# Embedded Stylesheets
 
-Through using the `style-loader` and the `css-loader` it's possible to embed stylesheets into a webpack javascript bundle. This way you can modularize your stylesheets with your other modules. This way stylesheets are as easy as `require("./stylesheet.css")`.
+By using `style-loader` and `css-loader` it's possible to embed stylesheets into a Webpack JavaScript bundle. This way you can modularize your stylesheets with your other modules, so stylesheets are as easy as `require("./stylesheet.css")`.
 
-## installation
+## Installation
 
-Install the loaders from npm.
+Install the loaders from `npm`.
 
 ``` text
 npm install style-loader css-loader --save-dev
 ```
 
-## configuration
+## Configuration
 
-Here is a configuration example that enables `require()` css:
+Here is a configuration example that enables `require()` CSS:
 
 ``` javascript
 {
@@ -27,9 +27,9 @@ Here is a configuration example that enables `require()` css:
 
 > For compile-to-css languages see the according loaders for configuration examples. You can pipe them...
 
-Keep in mind that it's difficult to manage the execution order of modules, so design your stylesheets so that order doesn't matter. (But you can rely on the order within a given CSS file.)
+Keep in mind that it's difficult to manage the execution order of modules, so design your stylesheets so that order doesn't matter. (You can, however, rely on the order within a given CSS file.)
 
-## using css
+## Using CSS
 
 ``` javascript
 // in your modules just require the stylesheet
@@ -37,9 +37,9 @@ Keep in mind that it's difficult to manage the execution order of modules, so de
 require("./stylesheet.css");
 ```
 
-# separate css bundle
+# Separate CSS Bundle
 
-In combination with the [extract-text-webpack-plugin](https://github.com/webpack/extract-text-webpack-plugin) it's possible to generate a native css output file.
+In combination with the [extract-text-webpack-plugin](https://github.com/webpack/extract-text-webpack-plugin) it's possible to generate a native CSS output file.
 
 With Code Splitting we can use two different modes:
 
@@ -48,15 +48,15 @@ With Code Splitting we can use two different modes:
 
 The first mode is recommended because it's optimal in regards to initial page loading time. In small apps with multiple entry points the second mode could be better because of HTTP request overheads and caching.
 
-## plugin installation
+## Plugin Installation
 
-Install the plugin from npm.
+Install the plugin from `npm`.
 
 ``` text
 npm install extract-text-webpack-plugin --save
 ```
 
-## general
+## General
 
 To use the plugin you need to flag modules that should be moved into the css file with a special loader. After the compilation in the optimizing phase of webpack the plugin checks which modules are relevant for extraction (in the first mode only these that are in an initial chunk). These modules are compiled for node.js usage and executed to get the content. Additionally the modules are recompiled in the original bundle and replaced with an empty module.
 
