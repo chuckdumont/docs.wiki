@@ -62,7 +62,7 @@ To use the plugin you need to flag modules that should be moved into the css fil
 
 A new asset is created for the extracted modules.
 
-## styles from initial chunks into separate css output file
+## Styles from Initial Chunks into Separate CSS Output File
 
 This examples shows multiple entry points, but also works with a single entry point.
 
