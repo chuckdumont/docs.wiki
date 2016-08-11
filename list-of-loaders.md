@@ -35,7 +35,7 @@
 * [`console`](https://github.com/eedrah/console-loader): Prints the resolved require of webpack to the console.
 * [`solc`](https://github.com/uzyn/solc-loader): Compiles Solidity code (`.sol`) and returns JavaScript objects with Application Binary Interface (ABI) and bytecode ready for deployment to Ethereum.
 * [`web3`](https://github.com/uzyn/web3-loader): Deploys Ethereum VM bytecode and returns ready-to-use JS instances of deployed smart contracts. Also returns initialized Web3 object.
-* [`includes`](https://github.com/hujinglin/includes-loader): Loader any text file and support nested includes
+* [`includes`](https://github.com/hujinglin/includes-loader): Load any text file and support nested includes
 * [`combine`](https://github.com/elliottsj/combine-loader): Combine results from multiple loaders into one object
 * [`regexp-replace`](https://github.com/EventMobi/regexp-replace-loader): Replace RegExp matches with a string
 
