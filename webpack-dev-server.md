@@ -328,6 +328,7 @@ var server = new WebpackDevServer(compiler, {
     aggregateTimeout: 300,
     poll: 1000
   },
+  // It's a required option.
   publicPath: "/assets/",
   headers: { "X-Custom-Header": "yes" },
   stats: { colors: true }
