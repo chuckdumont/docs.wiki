@@ -74,6 +74,8 @@
 * [`react-intl`](https://github.com/danilobuerger/react-intl-loader) Loads react-intl locale data via `require.ensure`
 * [`font-subset`](https://github.com/dematerializer/font-subset-loader): Loads a transformed font resource that contains only a specified subset of glyphs with all other glyphs stripped out.
 * [`w3c-manifest`](https://github.com/mariusGundersen/w3c-manifest-loader): Loads a WebApp manifest.json file.
+* [`web-app-manifest`](https://www.npmjs.com/package/web-app-manifest-loader): Load images referenced in the icons and splash_screens fields in a Web App Manifest.
+* [`manifest-scope`](https://www.npmjs.com/package/manifest-scope-loader): Sets the scope of a web app manifest to the public path.
 
 ## dialects
 
@@ -180,6 +182,8 @@
 * [`preprocessor`](https://github.com/artificialtrends/preprocess-loader): The preprocessor-loader provides the ability to preprocess source files through user defined regular expressions, macros, and callback routines. All user defined logic can be applied to line scope or source scope.
 * [`amdi18n-loader`](https://github.com/TooBug/webpack-amdi18n-loader): I18n loader similar to require.js i18n plugin. The language packs support AMD/CommonJS module and can be written in `.json` / `.js` / `.coffee` files.
 * [`sprockets-preloader`](https://www.npmjs.com/package/sprockets-preloader): Translate sprockets require directives into JavaScript module dependencies. Useful for migrating a Rails project to Webpack module bundling.
+* [`properties`](https://www.npmjs.com/package/properties-loader): Loader for .properties files.
+* [`transifex`](https://www.npmjs.com/package/transifex-loader): Fetch imported translation files from transifex.
 
 ## support
 * [`mocha`](https://github.com/webpack/mocha-loader): do tests with mocha in browser or node.js
