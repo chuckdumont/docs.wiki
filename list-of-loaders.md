@@ -137,6 +137,7 @@
 * [`nunjucks`](https://github.com/at0g/nunjucks-loader): Precompiles nunjucks templates
 * [`soy`](https://github.com/bendman/soy-loader): Compiles Google Closure templates and returns the namespace with render functions
 * [`smarty`](https://github.com/zhiyan/smarty-loader): Pre-compiles php smarty templates and returns a function
+* [`swagger`](https://github.com/mbaasy/swagger-loader): Compiles Swagger/OpenAPI JSON and YAML specifications.
 * [`template-string`](https://github.com/bradbenvenuti/template-string-loader): Use ES6 template strings for html templates
 * [`ect`](https://github.com/cusspvz/ect-loader): Compile [ectjs](http://ectjs.com/) templates
 * [`tmodjs`](https://github.com/xosuperpig/tmodjs-loader): Load [art-template](https://github.com/aui/artTemplate) , a template-engine that is widely used in China.
