@@ -162,7 +162,7 @@ MyPlugin.prototype.apply = function(compiler) {
   });
 };
 
-return MyPlugin;
+module.exports = MyPlugin;
 ```
 
 - `compilation.modules`: An array of modules (built inputs) in the compilation. Each module manages the build of a raw file from your source library.
@@ -197,7 +197,7 @@ MyPlugin.prototype.apply = function(compiler) {
   }.bind(this));
 };
 
-return MyPlugin;
+module.exports = MyPlugin;
 ```
 
 You may also feed new file paths into the watch graph to receive compilation triggers when those files change. Simply push valid filepaths into the `compilation.fileDependencies` array to add them to the watch. Note: the `fileDependencies` array is rebuilt in each compilation, so your plugin must push its own watched dependencies into each compilation to keep them under watch.
@@ -224,5 +224,5 @@ MyPlugin.prototype.apply = function(compiler) {
   }.bind(this));
 };
 
-return MyPlugin;
+module.exports = MyPlugin;
 ```
