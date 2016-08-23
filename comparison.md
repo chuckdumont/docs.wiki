@@ -6,7 +6,7 @@
 | AMD `define` | **yes** | **yes** | [deamdify](https://github.com/jaredhanson/deamdify) | yes | no |
 | AMD `require` | **yes** | **yes** | no | yes | no |
 | AMD `require` loads on demand | **yes** | with manual configuration | no | yes | no |
-| ES2015 `import`/`export` | no | no | no | **yes** | **yes** |
+| ES2015 `import`/`export` | **yes**(vr. 2) | no | no | **yes** | **yes** |
 | Generate a single bundle | **yes** | yes♦ | yes | yes | yes |
 | Load each file separate | no | yes | no | yes | no |
 | Multiple bundles | **yes** | with manual configuration | with manual configuration | yes | no |
