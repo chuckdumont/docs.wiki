@@ -148,11 +148,11 @@ Note that many editors support "safe write" feature and have it enabled by defau
 
 ## Proxy
 
-The Webpack dev server makes use of [node-http-proxy](https://github.com/nodejitsu/node-http-proxy) to optionally proxy requests to a separate, possibly external, backend server. A sample configuration is below.
+The Webpack dev server makes use of [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) to optionally proxy requests to a separate, possibly external, backend server. A sample configuration is below.
 
 ```javascript
 proxy: {
-  '/some/path*': {
+  '/api': {
     target: 'https://other-server.example.com',
     secure: false
   }
@@ -162,7 +162,7 @@ proxy: {
 {
   devServer: {
     proxy: {
-      '/some/path*': {
+      '/api': {
         target: 'https://other-server.example.com',
         secure: false
       }
@@ -171,7 +171,7 @@ proxy: {
 }
 ```
 
-See the [node-http-proxy Options documentation](https://github.com/nodejitsu/node-http-proxy#options) for available configuration.
+See the [http-proxy-middleware Options documentation](https://github.com/chimurai/http-proxy-middleware#options) for available configuration.
 
 Proxying some URLs can be useful for a variety of configurations. One example is to serve JavaScript files and other static assets from the local development server but still send API requests to an external backend development server. Another example is splitting requests between two separate backend servers such as an authentication backend and a application backend.
 
@@ -183,7 +183,7 @@ For example, the configuration below will not proxy HTTP requests that originate
 
 ```javascript
 proxy: {
-  '/some/path*': {
+  '/some/path': {
     target: 'https://other-server.example.com',
     secure: false,
     bypass: function(req, res, proxyOptions) {
@@ -203,7 +203,7 @@ For example, the configuration below will rewrite the HTTP requests to remove th
 
 ```javascript
 proxy: {
-  '/api/*': {
+  '/api': {
     target: 'https://other-server.example.com',
     rewrite: function(req) {
       req.url = req.url.replace(/^\/api/, '');
@@ -214,7 +214,7 @@ proxy: {
 
 ### Proxying local virtual hosts
 
-It seems that `node-http-proxy` pre-resolve the local hostnames into `localhost`, you will need the following config to fix the proxy request
+It seems that `http-proxy-middleware` pre-resolves the local hostnames into `localhost`, you will need the following config to fix the proxy request:
 
 ```javascript
 var server = new webpackDevServer(compiler, {
