@@ -258,6 +258,7 @@ There are some additional options:
 * `--inline`: embed the _webpack-dev-server_ runtime into the _bundle_.
 * `--hot`: adds the `HotModuleReplacementPlugin` and switch the server to _hot mode_. Note: make sure you don't add `HotModuleReplacementPlugin` twice.
 * `--hot --inline` also adds the `webpack/hot/dev-server` entry.
+* `--public`: overrides the host and port used in `--inline` mode for the client (useful for a VM or Docker).
 * `--lazy`: no watching, compiles on request (cannot be combined with `--hot`).
 * `--https`: serves _webpack-dev-server_ over HTTPS Protocol. Includes a self-signed certificate that is used when serving the requests.
 * `--cert`, `--cacert`, `--key`: Paths the certificate files.
