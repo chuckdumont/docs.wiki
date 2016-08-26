@@ -197,7 +197,7 @@ proxy: {
 
 ### Rewriting URLs of proxy request
 
-(Added in v???) The request to the proxy can be optionally rewritten by providing a function. The function can inspect and change the HTTP request.
+(Added in v1.15.0) The request to the proxy can be optionally rewritten by providing a function. The function can inspect and change the HTTP request.
 
 For example, the configuration below will rewrite the HTTP requests to remove the part `/api` at the beginning of the URL.
 
@@ -205,12 +205,12 @@ For example, the configuration below will rewrite the HTTP requests to remove th
 proxy: {
   '/api': {
     target: 'https://other-server.example.com',
-    rewrite: function(req) {
-      req.url = req.url.replace(/^\/api/, '');
-    }
+    pathRewrite: {'^/api' : ''}
   }
 }
 ```
+
+Note that `pathRewrite` is a feature from http-proxy-middleware, so check out [their docs](https://github.com/chimurai/http-proxy-middleware#http-proxy-middleware-options) for more configuration.
 
 ### Proxying local virtual hosts
 
