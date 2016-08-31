@@ -200,7 +200,7 @@ Additional options:
 
 * `comments` (`boolean|RegExp|function(astNode, comment) -> boolean`): configure preservation of comments in output.
 
-   Defaults to preserving comments containing `/!**`, `@preserve` or `@license`.
+   Defaults to preserving comments containing `/*!`, `/**!`, `@preserve` or `@license`.
 
    If `comments` config is also provided in an `output` object, it will override this configuration.
 
