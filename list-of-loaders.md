@@ -144,6 +144,7 @@
 * [`layout`](https://github.com/uxnow/layout-loader): You can use require directly in html now!
 * [`swig`](https://github.com/coditorium/nodejs-swig-loader): Webpack Swig loader
 * [`twig`](https://github.com/zimmo-be/twig-loader): Webpack Twig.js loader
+* [`mjml-with-images`](https://github.com/nodkz/mjml-with-images-loader) Compiles MJML files with images to responsive email HTML.
 
 
 ## styling
