@@ -1,4 +1,8 @@
-The _webpack-dev-server_ is a little node.js [Express](http://expressjs.com/) server, which uses the _[[webpack-dev-middleware]]_ to serve a _webpack bundle_. It also has a little runtime which is connected to the server via [Sock.js](http://sockjs.org). The server emits information about the compilation state to the client, which reacts to those events. You can choose between different modes, depending on your needs. So let's say you have the following config file (`webpack.config.js`):
+The _webpack-dev-server_ is a little Node.js [Express](http://expressjs.com/) server, which uses the _[[webpack-dev-middleware]]_ to serve a _webpack bundle_. It also has a little runtime which is connected to the server via [Sock.js](http://sockjs.org). 
+
+The server emits information about the compilation state to the client, which reacts to those events. You can choose between different modes, depending on your needs. 
+
+Let's say you have the following config file (`webpack.config.js`):
 
 ```javascript
 var path = require("path");
@@ -15,7 +19,7 @@ module.exports = {
 ```
 You have an `app` folder with your initial entry point that _webpack_ will bundle into a `bundle.js` file in the `build` folder.
 
-**NOTE:** The webpack dev server is a separate NPM package, which can be installed with the command `npm install webpack-dev-server`.
+**NOTE:** The webpack dev server is a separate NPM package. You can install it with: `npm install webpack-dev-server`.
 
 ## Content Base
 The _webpack-dev-server_ will serve the files in the current directory, unless you configure a specific content base. 
@@ -24,11 +28,13 @@ The _webpack-dev-server_ will serve the files in the current directory, unless y
 $ webpack-dev-server --content-base build/
 ```
 
-Using this config _webpack-dev-server_ will serve the static files in your `build` folder. It'll watch your source files for changes and when changes are made the _bundle_ will be recompiled. This modified _bundle_ is served from memory at the relative path specified in `publicPath` (see [API](#api)). It will not be written to your configured output directory. Where a _bundle_ already exists at the same url path the _bundle_ in memory will take precedence (by default).
+Using this configuration, _webpack-dev-server_ will serve the static files in your `build` folder. It'll watch your source files, and recompile _bundle_ whenever they are changed. 
 
-For example with the configuration above your _bundle_ will be available at `localhost:8080/assets/bundle.js`
+This modified _bundle_ is served from memory at the relative path specified in `publicPath` (see [API](#api)). It will not be written to your configured `output` directory. Where a _bundle_ already exists at the same URL path, the _bundle_ in memory takes precedence (by default).
+
+Using the configuration above, the _bundle_ is available at `localhost:8080/assets/bundle.js`.
  
-To load your bundled files, you will need to create an `index.html` file in the `build` folder from which static files are served (`--content-base` option). e.g:
+To load your bundled files, you will need to create an `index.html` file in the `build` folder from which static files are served (`--content-base` option).  Here's an example:
 
 ```html
 <!DOCTYPE html>
@@ -43,23 +49,25 @@ To load your bundled files, you will need to create an `index.html` file in the 
 </html>
 ```
 
-By default go to `localhost:8080/` to launch your app. For example with the configuration above (with publicPath) go to `localhost:8080/assets/`.
+By default, go to `localhost:8080/` to launch your app. In this example's configuration (with `publicPath`), go to `localhost:8080/assets/`.
 
 ## Automatic Refresh
 
 The _webpack-dev-server_ supports multiple modes to automatic refresh the page:
 
-* Iframe mode (page is embedded in an iframe and reloaded on change)
-* Inline mode (a small webpack-dev-server client entry is added to the bundle which refresh the page on change)
+* **Iframe mode** (page is embedded in an `iframe` and reloaded on change)
+* **Inline mode** (a small webpack-dev-server client entry is added to the bundle which refresh the page on change)
 
-Each mode also supports Hot Module Replacement in which the bundle is notified that a change happened instead of a full page reload. A Hot Module Replacement runtime could then load the updated modules and inject them into the running app.
+Each mode also supports **Hot Module Replacement**. In Hot Module replacement, the bundle is notified that a change happened (rather than a full page reload). A Hot Module Replacement runtime could then load the updated modules and inject them into a running app.
 
 ### Iframe mode
-To use the iframe mode no additional configuration is needed. Just navigate the browser to `http://<host>:<port>/webpack-dev-server/<path>`. I. e. with the above configuration `http://localhost:8080/webpack-dev-server/index.html`.
+To use the iframe mode no additional configuration is needed. Just navigate the browser to `http://«host»:«port»/webpack-dev-server/«path»`. 
+
+With the above configuration: `http://localhost:8080/webpack-dev-server/index.html`.
 
 * No configuration change needed.
 * Nice information bar on top of your app.
-* Url changes in the app are **not** reflected in the browsers url bar.
+* URL changes in the app are **not** reflected in the browser's URL bar.
 
 ### Inline mode
 To use the inline mode, either
@@ -67,18 +75,22 @@ To use the inline mode, either
 * specify `--inline` on the command line. 
 * specify `devServer: { inline: true }` in your `webpack.config.js`
 
-This adds the webpack-dev-server client entry point to the webpack configuration. There is no change in the url required. Just navigate to `http://<host>:<port>/<path>`. I. e. with the above configuration `http://localhost:8080/index.html`.
+This adds the webpack-dev-server client entry point to the webpack configuration. There is no change in the URL required. Just navigate to `http://«host»:«port»/«path»`. 
+  
+With the above configuration: `http://localhost:8080/index.html`.
 
 * Command line flag needed.
 * Status information in the browser log.
-* Url changes in the app are reflected in the browsers url bar.
+* URL changes in the app are reflected in the browsers URL bar.
 
 
-#### Inline mode with node.js API
+#### Inline mode with Node.js API
 
-There is no `inline: true` flag in the webpack-dev-server configuration, because the webpack-dev-server module has no access to the webpack configuration. Instead the user must add the webpack-dev-server client entry point to the webpack configuration.
+There is no `inline: true` flag in the webpack-dev-server configuration, because the webpack-dev-server module has no access to the webpack configuration. Instead, the user must add the webpack-dev-server client entry point to the webpack configuration.
 
-To do this just add `webpack-dev-server/client?http://<path>:<port>/` to (all) entry point(s). I. e. with the above configuration:
+To do this, simply add the following to all entry points: `webpack-dev-server/client?http://«path»:«port»/` 
+
+With the above configuration:
 
 ``` js
 var config = require("./webpack.config.js");
@@ -107,8 +119,8 @@ The easiest way to use Hot Module Replacement with the webpack-dev-server is to 
 #### Hot Module Replacement with Inline mode on CLI
 
 Nothing more is needed. `--inline --hot` does all the relevant work automatically. The CLI of the webpack-dev-server automatically adds the special `webpack/hot/dev-server` entry point to your configuration.
-
-Just navigate to `http://<host>:<port>/<path>` and let the magic happen.
+ 
+Just navigate to `http://«host»:«port»/«path»` and let the magic happen.
 
 You should see the following messages in the browser log:
 
@@ -132,7 +144,7 @@ Three changes are needed:
 * add the `new webpack.HotModuleReplacementPlugin()` to the webpack configuration.
 * add `hot: true` to the webpack-dev-server configuration to enable HMR on the server.
 
-I. e. with the above configuration:
+With the above configuration:
 
 ``` js
 var config = require("./webpack.config.js");
@@ -144,12 +156,13 @@ var server = new webpackDevServer(compiler, {
 });
 server.listen(8080);
 ```
+
 ### Working with editors/IDEs supporting "safe write"
 
 Note that many editors support "safe write" feature and have it enabled by default, which makes dev server unable to watch files correctly. "Safe write" means changes are not written directly to original file but to temporary one instead, which is renamed and replaces original file when save operation is completed successfully. This behaviour causes file watcher to lose the track because the original file is removed. In order to prevent this issue, you have to disable "safe write" feature in your editor.
 
-* **VIM** - set ":set backupcopy=yes" ([see documentation](http://vimdoc.sourceforge.net/htmldoc/options.html#'backupcopy'))
-* **IntelliJ** - Settings -> System Settings -> Synchronization -> disable "safe write" (may differ in various IntelliJ IDEs, but you can still use the search feature)
+* **VIM** - set `:set backupcopy=yes` ([see documentation](http://vimdoc.sourceforge.net/htmldoc/options.html#'backupcopy'))
+* **IntelliJ** - **Settings ▶︎ System Settings ▶︎ Synchronization ▶︎ disable `safe write`** (may differ in various IntelliJ IDEs, but you can still use the search feature)
 
 ## Proxy
 
@@ -182,7 +195,7 @@ Proxying some URLs can be useful for a variety of configurations. One example is
 
 ### Bypass the Proxy
 
-(Added in v1.13.0.) The proxy can be optionally bypassed based on the return from a function. The function can inspect the HTTP request, response, and any given proxy options. It must return either `false` or a URL path that will be served _instead_ of continuing to proxy the request.
+_(Added in v1.13.0)_ The proxy can be optionally bypassed based on the return from a function. The function can inspect the HTTP request, response, and any given proxy options. It must return either `false` or a URL path that will be served _instead_ of continuing to proxy the request.
 
 For example, the configuration below will not proxy HTTP requests that originate from a browser. This is similar to the `historyApiFallback` option: browser requests will receive the HTML file as normal but API requests will be proxied to the backend server.
 
@@ -202,7 +215,7 @@ proxy: {
 
 ### Rewriting URLs of proxy request
 
-(Added in v1.15.0) The request to the proxy can be optionally rewritten by providing a function. The function can inspect and change the HTTP request.
+_(Added in v1.15.0)_ The request to the proxy can be optionally rewritten by providing a function. The function can inspect and change the HTTP request.
 
 For example, the configuration below will rewrite the HTTP requests to remove the part `/api` at the beginning of the URL.
 
