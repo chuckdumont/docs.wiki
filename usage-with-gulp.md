@@ -10,7 +10,7 @@ gulp.task('default', function() {
     .pipe(gulp.dest('dist/'));
 });
 ```
-The above will compile src/entry.js into assets with webpack into dist/ with the output filename of [hash].js (webpack generated hash of the build). 
+The above will compile `src/entry.js` into assets with webpack into `dist/` with the output filename of `«hash».js` (a webpack-generated hash of the build). 
 
 Or just pass in your `webpack.config.js`:
 ```js
@@ -47,7 +47,7 @@ gulp.task("webpack", function(callback) {
 
 ## [[webpack-dev-server]]
 
-> Don't be too lazy to integrate the webpack-dev-server into your development process. It's an important tool for productivity.
+> Don't be too lazy to integrate the `webpack-dev-server` into your development process. It's an important tool for productivity.
 
 ``` javascript
 gulp.task("webpack-dev-server", function(callback) {
