@@ -14,6 +14,8 @@
 
 ## Articles
 
+### [Setting Up Angular 2 with Webpack](http://semaphoreci.com/community/tutorials/setting-up-angular-2-with-webpack)
+
 ### [Webpack & Babel 3가지 설정 방법](http://bglee.me/posts/2016/webpack-babel/)
 
 2016-07-21 @deptno
