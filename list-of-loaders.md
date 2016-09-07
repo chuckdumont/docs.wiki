@@ -19,6 +19,7 @@
 * [`cowsay`](https://github.com/nelix/cowsay-loader): Emits a module with a cowsay header.
 * [`dsv`](https://github.com/wbkd/dsv-loader): Loads csv/tsv files.
 * [`glsl`](https://github.com/makio64/shader-loader): Loads glsl files and support glsl-chunks.
+* [`glsl-template`](https://github.com/yuri-karadzhov/glsl-template-loader): Loads glsl shader files. Support #include directive and template variables.
 * [`render-placement`](https://github.com/zackify/render-placement-loader): Adds React.render to your component for you (not very practical in most cases)
 * [`xml`](https://github.com/gisikw/xml-loader): Loads XML as JSON.
 * [`svg-react`](https://github.com/jhamlet/svg-react-loader): Load SVG files as JSX-ified React.createClass declarations.
