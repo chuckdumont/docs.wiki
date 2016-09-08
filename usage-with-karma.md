@@ -40,8 +40,13 @@ module.exports = function(config) {
 
 		webpackMiddleware: {
 			// webpack-dev-middleware configuration
-			// i. e.
-			noInfo: true
+			// i.e.
+			noInfo: true,
+			// and use stats to turn off verbose output
+			stats: {
+				// options i.e. 
+				chunks: false
+			}
 		},
 
 		plugins: [
@@ -51,6 +56,8 @@ module.exports = function(config) {
 	});
 };
 ```
+
+For additional information about webpackMiddleware.stats options see [Stats Options](http://webpack.github.io/docs/node.js-api.html#stats-tojson)
 
 ## Alternative usage
 
