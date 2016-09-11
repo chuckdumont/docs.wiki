@@ -311,7 +311,7 @@ var server = new WebpackDevServer(compiler, {
   // webpack-dev-server options
 
   contentBase: "/path/to/directory",
-  // or: contentBase: "http://localhost/",
+  // Can also be an array, or: contentBase: "http://localhost/",
 
   hot: true,
   // Enable special support for Hot Module Replacement
