@@ -55,6 +55,7 @@
 * [`react-hot`](https://github.com/gaearon/react-hot-loader): Allows to live-edit React components while keeping them mounted and preserving their state.
 * [`image`](https://github.com/tcoopman/image-webpack-loader): Compresses your images. Ideal to use together with `file` or `url`.
 * [`img`](https://github.com/thetalecrafter/img-loader): Load and compress images with imagemin.
+* [`image-maxsize`](https://github.com/shekhei/image-maxsize-webpack-loader): resize images to fit maximum width/height dimensions while retaining their aspect ratio.
 * [`base64-image`](https://www.npmjs.com/package/base64-image-loader): Load image as base64 string src
 * [`responsive`](https://github.com/herrstucki/responsive-loader): Create multiple resized images for use with `srcset` and CSS media queries
 * [`svgo`](https://github.com/pozadi/svgo-loader): Compresses SVG images using [svgo](https://github.com/svg/svgo) library
