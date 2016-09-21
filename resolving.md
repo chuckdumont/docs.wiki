@@ -1,6 +1,6 @@
 The resolving process is pretty simple. We distinguish three types of requests:
 
-* absolute path: `require("/home/me/file")` `require("C:\Home\me\file")`
+* absolute path: `require("/home/me/file")` `require("C:\\Home\\me\\file")`
 * relative path: `require("../src/file")` `require("./file")`
 * module path: `require("module")` `require("module/lib/file")`
 
