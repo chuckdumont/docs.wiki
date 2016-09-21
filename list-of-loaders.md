@@ -103,6 +103,7 @@
 * [`wisp`](https://github.com/girvo/wisp-loader): Loads [Wisp](https://github.com/Gozala/wisp) modules and compiles them to JavaScript.
 * [`sibilant`](https://github.com/jbr/sibilant-webpack-loader): Loads [Sibilant](https://github.com/jbr/sibilant) files and compiles them to JavaScript.
 * [`ion`](https://github.com/ion-lang/loader): Loads [ion](https://github.com/ion-lang/ion) files and compiles them to JavaScript.
+* [`json-files-merge`](https://github.com/dsebastien/json-files-merge-loader): Loads and merges JSON files for inclusion in bundles (useful JSON-based i18n/config merging)
 
 ## templating
 
