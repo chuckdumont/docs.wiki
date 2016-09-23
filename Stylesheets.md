@@ -25,7 +25,7 @@ Here is a configuration example that enables `require()` CSS:
 }
 ```
 
-> For compile-to-css languages see the according loaders for configuration examples. You can pipe them...
+> For compile-to-css languages see the corresponding loaders for configuration examples. You can pipe them...
 
 Keep in mind that it's difficult to manage the execution order of modules, so design your stylesheets so that order doesn't matter. (You can, however, rely on the order within a given CSS file.)
 
