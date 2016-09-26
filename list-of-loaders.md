@@ -78,6 +78,7 @@
 * [`w3c-manifest`](https://github.com/mariusGundersen/w3c-manifest-loader): Loads a WebApp manifest.json file.
 * [`web-app-manifest`](https://www.npmjs.com/package/web-app-manifest-loader): Load images referenced in the icons and splash_screens fields in a Web App Manifest.
 * [`manifest-scope`](https://www.npmjs.com/package/manifest-scope-loader): Sets the scope of a web app manifest to the public path.
+* [`less-vars`](https://www.npmjs.com/package/less-vars-loader): Extracts variables from a given less file and returns it as JSON.
 
 ## dialects
 
