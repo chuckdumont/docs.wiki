@@ -428,6 +428,10 @@ Generates a HTML5 Application Cache manifest
 
 Plugin which brings offline support into your project. It generates `ServiceWorker` based on output files and chosen update strategy. `AppCache` is used as a fallback when `ServiceWorker` is not available.
 
+### [`SW-Precache-Webpack-Plugin`](https://github.com/goldhand/sw-precache-webpack-plugin) [![npm](https://img.shields.io/npm/dm/sw-precache-webpack-plugin.svg?style=flat-square)](https://www.npmjs.com/package/sw-precache-webpack-plugin)
+
+Use a service worker to cache all your bundles' emitted assets. This plugin will generate a service worker file using [__sw-precache__](https://github.com/GoogleChrome/sw-precache) then add it to your build directory. You can optionally pass your own _sw-precache_ config options.
+
 ### [`ImageminPlugin`](https://github.com/Klathmon/imagemin-webpack-plugin)[![npm](https://img.shields.io/npm/dm/imagemin-webpack-plugin.svg?style=flat-square)]()
 
 Compresses and optimizes your images using [`Imagemin`](https://github.com/imagemin/imagemin). Unlike [`image-webpack-loader`](https://github.com/tcoopman/image-webpack-loader) this will also optimize images from plugins like [`favicons-webpack-plugin`](https://github.com/jantimon/favicons-webpack-plugin).
