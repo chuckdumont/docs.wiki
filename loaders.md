@@ -2,7 +2,7 @@
 
 Loaders allow you to preprocess files as you `require()` or "load" them. Loaders are kind of like "tasks" are in other build tools, and provide a powerful way to handle frontend build steps. Loaders can transform files from a different language like, CoffeeScript to JavaScript, or inline images as data URLs. Loaders even allow you to do things like `require()` css files right in your JavaScript!
 
-To tell Webpack to transform a module with a loader, you can specify the loader in the module __request__, such as in a `require` call.
+To tell Webpack to transform a module with a loader, you can specify the loader in the Webpack [[configuration]] file (preferred) or in the module __request__, such as in a `require` call.
 
 ``` javascript
 var moduleWithOneLoader = require("my-loader!./my-awesome-module");
@@ -49,6 +49,12 @@ Specifying loaders in each module request can be brittle and repetitive. Webpack
 ```
 
 See the [[configuration]] page for more information about configuring loaders.
+
+Note that loaders such as `coffee-loader` or `json-loader` are modules, which you can install from NPM. For example:
+
+```sh
+npm install json-loader --save-dev
+```
 
 ## loader order
 
