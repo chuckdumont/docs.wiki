@@ -101,7 +101,7 @@ Read more about [[CommonJS]] and [[AMD]].
 
 ## ES6 Modules
 
-EcmaScript6 adds some language constructs to JavaScript, which form another module system.
+ECMAScript 2015 (6th Edition), adds some language constructs to JavaScript, which form another module system.
 
 ``` javascript
 import "jquery";
