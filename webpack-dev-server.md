@@ -28,7 +28,7 @@ The _webpack-dev-server_ will serve the files in the current directory, unless y
 $ webpack-dev-server --content-base build/
 ```
 
-Using this configuration, _webpack-dev-server_ will serve the static files in your `build` folder. It'll watch your source files, and recompile _bundle_ whenever they are changed. 
+Using this configuration, _webpack-dev-server_ will serve the static files in your `build` folder. It'll watch your source files, and recompile the bundle whenever they are changed. 
 
 This modified _bundle_ is served from memory at the relative path specified in `publicPath` (see [API](#api)). It will not be written to your configured `output` directory. Where a _bundle_ already exists at the same URL path, the _bundle_ in memory takes precedence (by default).
 
@@ -79,9 +79,9 @@ This adds the webpack-dev-server client entry point to the webpack configuration
   
 With the above configuration: `http://localhost:8080/index.html`.
 
-* Command line flag needed.
-* Status information in the browser log.
-* URL changes in the app are reflected in the browsers URL bar.
+* Config option or command line flag needed.
+* Status information in the console log.
+* URL changes in the app are reflected in the browser's URL bar.
 
 
 #### Inline mode with Node.js API
