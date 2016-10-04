@@ -80,7 +80,7 @@ This adds the webpack-dev-server client entry point to the webpack configuration
 With the above configuration: `http://localhost:8080/index.html`.
 
 * Config option or command line flag needed.
-* Status information in the console log.
+* Status information in the console and (briefly) in the browser's console log.
 * URL changes in the app are reflected in the browser's URL bar.
 
 
