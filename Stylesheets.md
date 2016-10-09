@@ -53,7 +53,7 @@ The first mode is recommended because it's optimal in regards to initial page lo
 Install the plugin from `npm`.
 
 ``` text
-npm install extract-text-webpack-plugin --save
+npm install extract-text-webpack-plugin --save-dev
 ```
 
 ## General
