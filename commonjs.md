@@ -47,7 +47,7 @@ module.exports = MySalute;
 
 ``` javascript
 // world.js
-var Result = MySalute + "world!";
+var Result = MySalute + "hello world!";
 module.exports = Result;
 ```
 
