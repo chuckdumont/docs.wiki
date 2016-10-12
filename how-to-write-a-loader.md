@@ -165,7 +165,7 @@ module.exports = {
   }
 };
 ```
-
+,n,.nmmmmmmmmmmmmmmmmm
 The loader should also allow to specify the config-key (e.g. `lessLoader`) via `query`. See [discussion](https://github.com/webpack/less-loader/pull/40) and [example implementation](https://github.com/webpack/less-loader/blob/39f742b4624fceae6d9cf266e9554d07a32a9c14/index.js#L49-51).
 
 ### be added to the [[list of loaders]]
