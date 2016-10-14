@@ -98,12 +98,12 @@ var env = process.env.NODE_ENV;
 ### `BannerPlugin`
 
 ``` javascript
-new webpack.BannerPlugin(banner, options)
+new webpack.BannerPlugin(options)
 ```
 
 Adds a banner to the top of each generated chunk.
 
-`banner` a string, it will be wrapped in a comment
+`options.banner` a string, it will be wrapped in a comment
 
 `options.raw` if true, banner will not be wrapped in a comment
 
