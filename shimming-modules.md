@@ -1,4 +1,4 @@
-In some cases webpack cannot parse some file, because it has a unsupported module format or isn't even in a module format. Therefore you have many options to convert the file into a module.
+In some cases webpack cannot parse some file, because it has an unsupported module format or isn't even in a module format. Therefore you have many options to convert the file into a module.
 
 
 
