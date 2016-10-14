@@ -679,6 +679,29 @@ new HtmlWebpackPlugin({ title: 'Webpack App' })
 Generates a solid base html page for your web application with all your webpack generated css and js files built in.
 Supports custom templates, favicon, html-minifications and more: 
 
+### [`StaticSiteGeneratorWebpackPlugin`](https://github.com/markdalgleish/static-site-generator-webpack-plugin) [![npm](https://img.shields.io/npm/dm/static-site-generator-webpack-plugin.svg?style=flat-square)]()
+
+Provide a series of paths to be rendered by executing your Webpack-compiled render function, allowing universal rendering techniques to be used at build time.
+
+``` javascript
+var StaticSiteGeneratorPlugin = require('static-site-generator-webpack-plugin');
+var paths = [ '/', '/blog/', '/blog/hello-world/', ... ];
+
+entry: {
+  'static-render': './static-render.js'
+},
+output: {
+  filename: 'static-render.js',
+  path: 'dist',
+  /* You must compile to UMD or CommonJS
+   * so it can be required in a Node context: */
+  libraryTarget: 'umd'
+},
+plugins: [
+  new StaticSiteGeneratorPlugin('static-render', paths)
+]
+```
+
 ### [`S3Plugin`](https://github.com/MikaAK/s3-plugin-webpack) [![npm](https://img.shields.io/npm/dm/webpack-s3-plugin.svg?style=flat-square)]()
 
 
