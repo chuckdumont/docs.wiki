@@ -25,7 +25,8 @@
 * [`svg-react`](https://github.com/jhamlet/svg-react-loader): Load SVG files as JSX-ified React.createClass declarations.
 * [`svg-url`](https://github.com/bhovhannes/svg-url-loader): Loads SVG file as utf-8 encoded data:URI string.
 * [`svg-as-symbol`](https://github.com/bhovhannes/svg-as-symbol-loader): Wraps content of root element of source SVG file  inside `symbol` element and returns resulting markup.
-* [`base64`](https://github.com/antelle/base64-loader): Loads file content as base64 string
+* [`base64`](https://github.com/antelle/base64-loader): Loads file content as base64 string.
+* [`base64-inline`](https://github.com/monolithed/base64-inline-loader): Loader supports the most popular file extensions and can be injected directly into a file as base64 string.
 * [`ng-annotate`](https://github.com/huston007/ng-annotate-loader): A loader to annotate dependency injections in `Angular.js` applications.
 * [`node`](https://github.com/webpack/node-loader): Loads `.node` files that are produced using node-gyp.
 * [`required`](https://www.npmjs.com/package/required-loader): Require a whole directory of trees in bulk. Require JS, Import CSS and imports stuff in it.
