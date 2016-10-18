@@ -1,28 +1,27 @@
-In some cases webpack cannot parse some file, because it has an unsupported module format or isn't even in a module format. Therefore you have many options to convert the file into a module.
+Not all JS files can be used directly with webpack. The file might be in an unsupported module format, or not even in any module format.
 
+Webpack provides several loaders to make these files work with webpack.
 
-
-# [[Using loaders]]
-
-On this page all examples with loaders are inlined into `require` calls. This is just for demonstration. You may want to configure them in your webpack config instead. Read [[Using loaders]] for more details how to do this.
-
-
+The examples on this use `require` to keep them short. You will usually want to configure them in your webpack config. See [[Using loaders]].
 
 # Importing
 
-Useful when a file has dependencies that are not imported via `require()`. 
+If a file has dependencies that are not imported via `require()`, you will need to use one of these loaders.
 
 ## [`imports-loader`](https://github.com/webpack/imports-loader)
 
-This loader allows you to put some modules or arbitrary JavaScript onto a local variable of the file.
+The imports loader allows you to use modules that depend on specific global variables.
+
+This is useful for third-party modules that rely on global variables like `$` or `this` being the `window` object. 
+The imports loader can add the necessary require('whatever') calls, so those modules work with webpack.
 
 Examples: 
 
-##### `file.js` expect a global variable `$` and you have a module `jquery` that should be used.
+##### `file.js` expects a global variable `$` and you have a module `jquery` that should be used.
 
 `require("imports?$=jquery!./file.js")`
 
-##### `file.js` expect its configuration on a global variable `xConfig` and you want it to be `{value:123}`.
+##### `file.js` expects its configuration on a global variable `xConfig` and you want it to be `{value:123}`.
 
 `require("imports?xConfig=>{value:123}!./file.js")`
 
