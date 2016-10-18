@@ -61,7 +61,7 @@ HelloCompilationPlugin.prototype.apply = function(compiler) {
       console.log("Assets are being optimized.");
     });
   });
-});
+};
 
 module.exports = HelloCompilationPlugin;
 ```
@@ -85,7 +85,7 @@ HelloAsyncPlugin.prototype.apply = function(compiler) {
     }, 1000);
 
   });
-});
+};
 
 module.exports = HelloAsyncPlugin;
 ```
