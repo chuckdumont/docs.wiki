@@ -1,3 +1,5 @@
+Resolve is used to find "import" and "require" references that are not immediately available in the current path. For example: how a call to require("../homepage") might be translated to ("../homepage/index.js") or how a import react from 'react' might be interpreted if your node_modules folder is named something else. [For more configuration options click here](https://webpack.github.io/docs/configuration.html#resolve)
+
 The resolving process is pretty simple. We distinguish three types of requests:
 
 * absolute path: `require("/home/me/file")` `require("C:\\Home\\me\\file")`
