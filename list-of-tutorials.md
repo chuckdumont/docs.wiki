@@ -18,6 +18,10 @@
 
 2016-09-06 @mmaksimovic
 
+### [step by stepで始めるwebpack](http://qiita.com/howdy39/items/48d85c430f90a21075cd)
+
+2016-08-08 @howdy39
+
 ### [Webpack & Babel 3가지 설정 방법](http://bglee.me/posts/2016/webpack-babel/)
 
 2016-07-21 @deptno
