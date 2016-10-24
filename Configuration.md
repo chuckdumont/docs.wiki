@@ -211,7 +211,7 @@ Filename template string of function for the `sources` array in a generated Sour
 
 `[resource-path]` is the same as `[resource]` but without the loader query params.
 
-`[loaders]` is the list of loaders and params up to the name of the rightmost loader (only explict loaders).
+`[loaders]` is the list of loaders and params up to the name of the rightmost loader (only explicit loaders).
 
 `[all-loaders]` is the list of loaders and params up to the name of the rightmost loader (including automatic loaders).
 
