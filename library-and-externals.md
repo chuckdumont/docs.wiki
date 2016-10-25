@@ -4,9 +4,9 @@ You developed a library and want to distribute it in compiled/bundled versions (
 
 Webpack has three [[configuration]] options that are relevant for these use cases: `output.library`, `output.libraryTarget` and `externals`.
 
-`output.libraryTarget` allows you to specify the type of output. I.e. CommonJs, AMD, for usage in a script tag or as UMD module.
-
 `output.library` allows you to optionally specify the name of your library.
+
+`output.libraryTarget` allows you to specify the type of output. I.e. CommonJs, AMD, for usage in a script tag or as UMD module.
 
 `externals` allows you to specify dependencies for your library that are not resolved by webpack, but become dependencies of the output. This means they are imported from the environment during runtime.
 
