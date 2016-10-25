@@ -40,7 +40,7 @@
 * [`includes`](https://github.com/hujinglin/includes-loader): Load any text file and support nested includes
 * [`combine`](https://github.com/elliottsj/combine-loader): Combine results from multiple loaders into one object
 * [`regexp-replace`](https://github.com/EventMobi/regexp-replace-loader): Replace RegExp matches with a string
-* [`icon-maker-loader`](https://github.com/unimonkiez/icon-maker-loader): Load SVG and bundle it to font and css, returns the class string to use that icon.
+* [`icon-maker`](https://github.com/unimonkiez/icon-maker-loader): Load SVG and bundle it to font and css, returns the class string to use that icon.
 
 
 ## packaging
