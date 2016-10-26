@@ -3,7 +3,7 @@
 | CommonJs `require` | **yes** | only wrapping in `define` | **yes** | yes | [commonjs-plugin](https://github.com/rollup/rollup-plugin-commonjs) |
 | CommonJs `require.resolve` | **yes** | no | no | no | no |
 | CommonJs `exports` | **yes** | only wrapping in `define` | **yes** | yes | [commonjs-plugin](https://github.com/rollup/rollup-plugin-commonjs) |
-| AMD `define` | **yes** | **yes** | [deamdify](https://github.com/jaredhanson/deamdify) | yes | no |
+| AMD `define` | **yes** | **yes** | [deamdify](https://github.com/jaredhanson/deamdify) | yes | [amd-plugin](https://github.com/piuccio/rollup-plugin-amd) |
 | AMD `require` | **yes** | **yes** | no | yes | no |
 | AMD `require` loads on demand | **yes** | with manual configuration | no | yes | no |
 | ES2015 `import`/`export` | **yes**(vr. 2) | no | no | **yes** | **yes** |
