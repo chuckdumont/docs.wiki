@@ -348,7 +348,7 @@ var server = new WebpackDevServer(compiler, {
   },
 
   clientLogLevel: "info",
-  // Control the console log messages shown in the browser when using inline modus. Can be `error`, `warning`, `info` or `none`.
+  // Control the console log messages shown in the browser when using inline mode. Can be `error`, `warning`, `info` or `none`.
 
   // webpack-dev-middleware options
   quiet: false,
