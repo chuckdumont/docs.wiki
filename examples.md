@@ -15,7 +15,6 @@
 
 ## module styles
 
-* [labeled modules](https://github.com/webpack/webpack/tree/master/examples/labeled-modules)
 * [CommonJs, AMD and labeled modules mixed](https://github.com/webpack/webpack/tree/master/examples/mixed)
 
 ## library and externals
