@@ -9,7 +9,7 @@ There are two ways to test web applications:
 
 The mocha-loader executes your code with the mocha framework. If you run the code it'll show the results in the web page.
 
-*Hint: when using `!` in the bash command line, you must escape it by prepending a `\`*
+*Tip: when using `!` in the bash command line, you must escape it by prepending a `\`*
 
 ``` sh
 webpack 'mocha!./test.js' testBundle.js
@@ -26,7 +26,7 @@ webpack-dev-server 'mocha!./test.js' --hot --inline --output-filename test.js
 open http://localhost:8080/test
 ```
 
-Hint: Use `--hot` and it'll only execute tests which have changed or have changed dependencies.
+Tip: Use `--hot` and it'll only execute tests which have changed or have changed dependencies.
 
 ### karma and webpack
 
