@@ -40,7 +40,7 @@ compiler.watch({ // watch options:
 
 An instance of `Compiler` has the following methods
 
-`compiler.run(callback)` - Builds the bundle(s).
+`compiler.run(callback)` - Builds the bundle(s). It makes an incremental build.
 * callback(err, stats) - A function that will be called with the build is complete.
 
 `var watcher = compiler.watch(watchOptions, handler)` - Builds the bundle(s) then starts the watcher, which rebuilds bundles whenever their source files change. Returns a `Watching` instance. Note: since this will automatically run an initial build, so you only need to run `watch` (and not `run`).
