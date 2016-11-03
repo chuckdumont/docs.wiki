@@ -108,31 +108,13 @@ You'll get these output files:
 * `posts.js` `posts.css`
 * `post.js` `post.css`
 * `about.js` `about.css`
-* `1.js` `2.js` (contain embedded styles)
+* Additional files required with `require.ensure` contain embedded styles
 
-## All Styles in a Separate CSS Output File
+or with `allChunks: true`
 
-To use this mode, set the option `allChunks` to `true`:
+* Additional files required with `require.ensure` don't contain embedded styles
 
-``` javascript
-// ...
-module.exports = {
-	// ...
-	plugins: [
-		new ExtractTextPlugin("[name].css", {
-			allChunks: true
-		})
-	]
-}
-```
 
-You'll get these output files:
-
-* `posts.js`
-* `post.js`
-* `about.js`
-* `1.js` `2.js` (don't contain embedded styles)
-* `style.css`
 
 ## Styles in Commons Chunk
 
@@ -159,4 +141,4 @@ You'll get these output files:
 
 or with `allChunks: true`
 
-* `1.js` `2.js` (don't contain embedded styles)
+* Additional files required with `require.ensure` don't contain embedded styles
