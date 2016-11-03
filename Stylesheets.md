@@ -119,7 +119,7 @@ To use this mode, set the option `allChunks` to `true`:
 module.exports = {
 	// ...
 	plugins: [
-		new ExtractTextPlugin("style.css", {
+		new ExtractTextPlugin("[name].css", {
 			allChunks: true
 		})
 	]
