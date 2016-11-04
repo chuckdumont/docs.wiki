@@ -11,7 +11,10 @@ npm install --save-dev karma-webpack
 ## Usage
 
 ``` javascript
-// Karma configuration
+// karma.conf.js  --  karma configuration
+
+// if you import your existing 'webpack.config.js' setup here,
+// be sure to read the note about 'entry' below.
 
 module.exports = function(config) {
 	config.set({
@@ -31,11 +34,11 @@ module.exports = function(config) {
 		},
 
 		webpack: {
-			// karma watches the test entry points
-			// (you don't need to specify the entry option)
+			// you don't need to specify the entry option because
+                        // karma watches the test entry points.
 			// webpack watches dependencies
 
-			// webpack configuration
+			// ... remainder of webpack configuration (or import)
 		},
 
 		webpackMiddleware: {
