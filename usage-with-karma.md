@@ -35,7 +35,7 @@ module.exports = function(config) {
 
 		webpack: {
 			// you don't need to specify the entry option because
-                        // karma watches the test entry points.
+            // karma watches the test entry points.
 			// webpack watches dependencies
 
 			// ... remainder of webpack configuration (or import)
