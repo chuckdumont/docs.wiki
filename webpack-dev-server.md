@@ -187,6 +187,15 @@ proxy: {
     }
   }
 }
+
+// Multiple entry
+proxy: [
+  {
+    context: ['/api-v1/**', '/api-v2/**'],
+    target: 'https://other-server.example.com',
+    secure: false
+  }
+]
 ```
 
 See the [http-proxy-middleware Options documentation](https://github.com/chimurai/http-proxy-middleware#options) for available configuration.
