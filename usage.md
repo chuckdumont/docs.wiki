@@ -246,7 +246,7 @@ Usually you'll want to do some additional processing of the bundle in your workf
 		},
 		module: {
 			loaders: [{
-				test: /\.jsx?$/,
+				test: /\.js?$/,
 				exclude: /node_modules/,
 				loader: 'babel-loader',
 			}]
