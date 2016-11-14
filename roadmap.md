@@ -1,5 +1,7 @@
 ## 2
-(for the most up to date version see https://docs.google.com/document/d/1tRc0MzvRdGK7EbG2LRW8vSyoxKhR_EvRUz3AQRyFZso/edit?pli=1)
+
+see https://webpack.js.io for the new documentation (currently work in progress)
+
 * native ES6 import, export and System.import
 * Tree Shaking for ES6
 * Needs Promise polyfill in old browsers (only if you're using code splitting)
