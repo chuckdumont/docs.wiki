@@ -446,10 +446,6 @@ new webpack.dependencies.LabeledModulesPlugin()
 
 Support Labeled Modules.
 
-### [`ComponentPlugin`](https://github.com/webpack/component-webpack-plugin) [![npm](https://img.shields.io/npm/dm/component-webpack-plugin.svg?style=flat-square)]()
-
-Use [component](https://github.com/component/component) with webpack. This project has been deprecated.
-
 ### [`AngularPlugin`](https://github.com/stackfull/angular-webpack-plugin) [![npm](https://img.shields.io/npm/dm/angular-webpack-plugin.svg?style=flat-square)]()
 
 Use angular.js modules with webpack.
