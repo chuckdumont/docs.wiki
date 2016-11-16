@@ -61,6 +61,7 @@
 * [`img`](https://github.com/thetalecrafter/img-loader): Load and compress images with imagemin.
 * [`image-maxsize`](https://github.com/shekhei/image-maxsize-webpack-loader): resize images to fit maximum width/height dimensions while retaining their aspect ratio.
 * [`base64-image`](https://www.npmjs.com/package/base64-image-loader): Load image as base64 string src
+* [`imgin`](https://github.com/jali-ai/imgin-loader): Generate placeholder images with different size, colors, text and font size.
 * [`responsive`](https://github.com/herrstucki/responsive-loader): Create multiple resized images for use with `srcset` and CSS media queries
 * [`svgo`](https://github.com/pozadi/svgo-loader): Compresses SVG images using [svgo](https://github.com/svg/svgo) library
 * [`svg-sprite`](https://github.com/kisenka/svg-sprite-loader): Like style-loader but for SVG: it creates a single SVG sprite from a set of images, appends it to DOM and returns relative `symbol` url to be used with svg's `<use>`.
