@@ -1,6 +1,6 @@
 ## 2
 
-see https://webpack.js.io for the new documentation (currently work in progress)
+see https://webpack.js.org for the new documentation (currently work in progress)
 
 * native ES6 import, export and System.import
 * Tree Shaking for ES6
