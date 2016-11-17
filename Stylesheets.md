@@ -34,7 +34,7 @@ Keep in mind that it's difficult to manage the execution order of modules, so de
 ``` javascript
 // in your modules just require the stylesheet
 // This has the side effect that a <style>-tag is added to the DOM.
-require("./stylesheet.css");
+require("css!./stylesheet.css");
 ```
 
 # Separate CSS Bundle
