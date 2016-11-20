@@ -1,5 +1,8 @@
 **webpack** is a **module bundler**.
 
+# This is the webpack 1.x documentation
+For documentation to webpack 2.x, please visit our [new documentation page!!](webpack.js.org)
+
 webpack takes modules with dependencies and generates static assets representing those modules.
 
 ![modules with dependencies ---webpack---> static assets](http://webpack.github.io/assets/what-is-webpack.png)
