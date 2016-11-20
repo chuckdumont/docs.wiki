@@ -4,7 +4,7 @@
 
 * `--display-error-details` give you more details.
 * Read [[Configuration]] regarding resolving starting at `resolve`
-  * loaders have their own resolving configuration `resolveLoader`
+* loaders have their own resolving configuration `resolveLoader`
 
 ## `npm link`ed modules don't find their dependencies
 
