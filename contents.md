@@ -1,7 +1,6 @@
 * Getting Started
   * [[Motivation]]
   * [[What is webpack? | What is webpack]]
-  * [[Installation]]
   * [[Usage]]
   * Require Modules
   * Vendor Modules
