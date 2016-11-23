@@ -230,7 +230,6 @@ require.ensure([], function(require) {
 * [with bundle-loader](https://github.com/webpack/webpack/tree/master/examples/code-splitting-bundle-loader)
 * [with context](https://github.com/webpack/webpack/tree/master/examples/code-splitted-require.context)
 * [with amd and context](https://github.com/webpack/webpack/tree/master/examples/code-splitted-require.context-amd)
-* [with deduplication](https://github.com/webpack/webpack/tree/master/examples/code-splitted-dedupe)
 * [named-chunks](https://github.com/webpack/webpack/tree/master/examples/named-chunks)
 * [multiple entry chunks](https://github.com/webpack/webpack/tree/master/examples/multiple-entry-points)
 * [multiple commons chunks](https://github.com/webpack/webpack/tree/master/examples/multiple-commons-chunks)
