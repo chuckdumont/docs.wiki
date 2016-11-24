@@ -16,14 +16,14 @@ AMD and CommonJs specify different methods to load code on demand. Both are supp
 require.ensure(dependencies, callback)
 ```
 
-The `require.ensure` method ensures that every dependency in `dependencies` can be synchronously required when calling the `callback`. `callback` is called with the `require` function as parameter.
+The `require.ensure` method ensures that every dependency in `dependencies` can be synchronously required when calling the `callback`. `callback` has no parameter.
 
 Example:
 
 ``` javascript
-require.ensure(["module-a", "module-b"], function(require) {
-	var a = require("module-a");
-	// ...
+require.ensure(["module-a", "module-b"], function() {
+  var a = require("module-a");
+  // ...
 });
 ```
 
@@ -43,7 +43,7 @@ Example:
 
 ``` javascript
 require(["module-a", "module-b"], function(a, b) {
-	// ...
+  // ...
 });
 ```
 
@@ -71,7 +71,7 @@ Luckily, there is a JavaScript API "loader" specification being written to handl
 import _ from 'lodash'
 
 // dynamic imports
-require.ensure([], function(require) {
+require.ensure([], function() {
   let contacts = require('./contacts')
 })
 ```
@@ -161,9 +161,9 @@ Example:
 ``` javascript
 var webpack = require("webpack");
 module.exports = {
-	entry: { a: "./a", b: "./b" },
-	output: { filename: "[name].js" },
-	plugins: [ new webpack.optimize.CommonsChunkPlugin("init.js") ]
+  entry: { a: "./a", b: "./b" },
+  output: { filename: "[name].js" },
+  plugins: [ new webpack.optimize.CommonsChunkPlugin("init.js") ]
 }
 ```
 
@@ -208,13 +208,13 @@ require.include(request)
 Example:
 
 ``` javascript
-require.ensure(["./file"], function(require) {
+require.ensure(["./file"], function() {
   require("./file2");
 });
 
 // is equal to
 
-require.ensure([], function(require) {
+require.ensure([], function() {
   require.include("./file");
   require("./file2");
 });
