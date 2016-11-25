@@ -157,6 +157,7 @@
 * [`swig`](https://github.com/coditorium/nodejs-swig-loader): Webpack Swig loader
 * [`twig`](https://github.com/zimmo-be/twig-loader): Webpack Twig.js loader
 * [`mjml-with-images`](https://github.com/nodkz/mjml-with-images-loader): Compiles MJML files with images to responsive email HTML.
+* [`webcomponents`](https://github.com/Roba1993/webcomponents-loader): Loads html webcomponents with some additional features. 
 
 
 ## styling
