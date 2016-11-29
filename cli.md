@@ -59,7 +59,7 @@ Equals to `--debug` `--devtool source-map` `--output-pathinfo`
 
 ### Production shortcut `-p`
 
-Equals to `--optimize-minimize` `--optimize-occurence-order`
+Equals to `--optimize-minimize` `--optimize-occurrence-order`
 
 
 
