@@ -751,7 +751,7 @@ Include polyfills or mocks for various node stuff:
 * `console`: `true` or `false`
 * `global`: `true` or `false`
 * `process`: `true`, `"mock"` or `false`
-* `buffer`: `true` or `false`
+* `Buffer`: `true` or `false`
 * `__filename`: `true` (real filename relative to the context option), `"mock"` (`"/index.js"`) or `false` (normal node __dirname)
 * `__dirname`: `true` (real dirname relative to the context option), `"mock"` (`"/"`) or `false` (normal node __dirname)
 * `<node buildin>`: `true`, `"mock"`, `"empty"` or `false`
@@ -763,7 +763,7 @@ Include polyfills or mocks for various node stuff:
 	console: false,
 	global: true,
 	process: true,
-	buffer: true,
+	Buffer: true,
 	__filename: "mock",
 	__dirname: "mock",
 	setImmediate: true
