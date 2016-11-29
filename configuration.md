@@ -763,7 +763,7 @@ Include polyfills or mocks for various node stuff:
 	console: false,
 	global: true,
 	process: true,
-	Buffer: true,
+	buffer: true,
 	__filename: "mock",
 	__dirname: "mock",
 	setImmediate: true
