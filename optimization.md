@@ -14,16 +14,6 @@ The entry chunks have higher priority for file size.
 
 
 
-## Deduplication
-
-If you use some libraries with cool dependency trees, it may occur that some files are identical. Webpack can find these files and deduplicate them. This prevents the inclusion of duplicate code into your bundle and instead applies a copy of the function at runtime. It doesn't affect semantics. You can enable it with:
-
-`--optimize-dedupe` resp. `new webpack.optimize.DedupePlugin()`
-
-This feature adds some overhead to the entry chunk.
-
-
-
 ## Chunks
 
 While writing your code, you may have already added many code split points to load stuff on demand. After compiling you might notice that there are too many chunks that are too small - creating larger HTTP overhead. Luckily, Webpack can post-process your chunks by merging them. You can provide two options:
