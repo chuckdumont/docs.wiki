@@ -56,7 +56,10 @@ require("not a".substr(4).replace("a", "b")); // => require(26)
 
 ## `require.context`
 
-You can create your own context with the `require.context` function. It allow to pass a directory, regular expression and a flag if subdirectories should be used too.
+You can create your own context with the `require.context` function. It allows you to pass three parameters:
+1. the directory to match within, 
+2. a boolean flag to include or exclude subdirectories, 
+3. a regular expression to match files against.
 
 ``` javascript
 require.context(directory, useSubdirectories = false, regExp = /^\.\//)
