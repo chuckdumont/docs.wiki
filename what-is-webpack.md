@@ -38,7 +38,9 @@ Read more about [[Using loaders]] and [[Loaders]].
 
 #### Clever parsing
 
-webpack has a clever parser that can process nearly every 3rd party library. It even allows expressions in dependencies like so `require("./templates/" + name + ".jade")`. It handles the most common module styles: [[CommonJs]] and [[AMD]].
+webpack has a clever parser that can process nearly every 3rd party library. 
+It even allows expressions in dependencies such as: `require("./templates/" + name + ".jade")`.
+It handles the most common module styles: [[CommonJs]] and [[AMD]].
 
 Read more about [[expressions in dependencies | Context]], [[CommonJs]] and [[AMD]].
 
