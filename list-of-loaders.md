@@ -42,6 +42,7 @@
 * [`combine`](https://github.com/elliottsj/combine-loader): Combine results from multiple loaders into one object
 * [`regexp-replace`](https://github.com/EventMobi/regexp-replace-loader): Replace RegExp matches with a string
 * [`icon-maker`](https://github.com/unimonkiez/icon-maker-loader): Load SVG and bundle it to font and css, returns the class string to use that icon.
+* [`skeleton`](https://github.com/anseki/skeleton-loader): Execute your custom procedure. It works as your custom loader.
 
 
 ## packaging
@@ -86,6 +87,7 @@
 * [`less-vars`](https://www.npmjs.com/package/less-vars-loader): Extracts variables from a given less file and returns it as JSON.
 * [`await`](https://www.npmjs.com/package/await-loader): Like `promise-loader`, but simpler. Wraps request in a `require.ensure` block (promise).
 * [`web-components`](https://www.npmjs.com/package/web-components-loader): Makes it incredibly easy to import a multi-file Web Component into your project.
+* [`htmlclean`](https://github.com/anseki/htmlclean-loader): Simple and safety HTML/SVG cleaner to minify without changing its structure.
 
 ## dialects
 
