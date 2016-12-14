@@ -584,14 +584,12 @@ It describes alternatives for the module name that are tried.
 
 ## `externals`
 
-Specify dependencies that shouldn't be resolved by webpack, but should become dependencies of the resulting bundle. The kind of the dependency depends on `output.libraryTarget`.
+Indicates dependencies that should not be bundled by webPack but instead remain requested by the resulting bundle. The requesting technique is modified to what is specified by `output.libraryTarget` or on a per dependency basis using a property-value pair object definition. Consequently, the value of `externals` may be a string, object, function, RegExp, or array as follows:
 
-As value an object, a string, a function, a RegExp, and an array is accepted.
-
-* string: An exact matched dependency becomes external. The same string is used as external dependency.
-* object: If an dependency matches exactly a property of the object, the property value is used as dependency. The property value may contain a dependency type prefixed and separated with a space. If the property value is `true` the property name is used instead. If the property value is `false` the externals test is aborted and the dependency is not external. See example below.
+* string: converts exactly matching dependencies request to the technique prescribe by `output.libraryTarget`.
+* object: provides a dictionary object describing he treatment of individual dependencies. The key must exactly match the associated dependencies request. The corresponding value may be `false` to ignore the externalization request and bundle the dependency anyway; `true` to bundle the dependency using the technique prescribed by `output.libraryTarget`; or a string containing two space separated names referring to a request technique per `output.libraryTarget` and a dependency reference, which may be different than the associated key.
 * function: `function(context, request, callback(err, result))` The function is called on each dependency. If a result is passed to the callback function this value is handled like a property value of an object (above bullet point).
-* RegExp: Every matched dependency becomes external. The matched text is used as the `request` for the external dependency.  Because the `request` _is the exact code_ used to generate the external code hook, if you are matching a commonjs package (e.g. '../some/package.js'), instead use the function external strategy. You can import the package via `callback(null, "require('" + request + "')"`, which generates a `module.exports = require('../some/package.js');`, using require outside of webpack context.
+* RegExp: Every matching dependency becomes external. The matching text is used as the `request` for the external dependency.  Because the `request` _is the exact code_ used to generate the external code hook, if you are matching a commonjs package (e.g. '../some/package.js'), use the function external strategy instead. You can then import the package via `callback(null, "require('" + request + "')"`, which generates a `module.exports = require('../some/package.js');`, using require outside of webpack context.
 * array: Multiple values of the scheme (recursive).
 
 Example:
@@ -602,9 +600,12 @@ Example:
 	externals: [
 		{
 			a: false, // a is not external
-			b: true, // b is external (require("b"))
-			"./c": "c", // "./c" is external (require("c"))
-			"./d": "var d" // "./d" is external (d)
+			b: true, // b is external `module.exports = b`
+			"./c": "c", // "./c" is external `module.exports = c`
+			"./d": "var d" // "./d" is external `module.exports = ./d`  <-- would be syntax error
+                        "./f": "commonjs2 ./a/b" // "./f" is external `module.exports = require("./a/b")`
+                        "./f": "commonjs ./a/b" // ...same as commonjs2
+                        "./f": "this ./a/b" // "./f" is external `(function() { module.exports = this["./a/b"]; }())`
 		},
 		// Every non-relative module is external
 		// abc -> require("abc")
