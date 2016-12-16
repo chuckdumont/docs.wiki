@@ -27,7 +27,7 @@
 | Minimizing | uglify | uglify, closure compiler | [uglifyify](https://github.com/hughsk/uglifyify) | yes | [uglify-plugin](https://github.com/TrySound/rollup-plugin-uglify) |
 | Mangle path names | **yes** | no | partial | yes | not required (path names are not included in the bundle) |
 | Runtime overhead | **243B + 20B per module + 4B per dependency** | 14.7kB + 0B per module + (3B + X) per dependency | 415B + 25B per module + (6B + 2X) per dependency | 5.5kB for self-executing bundles, 38kB for full loader and polyfill, 0 plain modules, 293B CJS, 139B ES6 System.register before gzip | **none for ES2015 modules** (other formats may have)
-| Dependencies | 19MB / 127 packages | 11MB / 118 packages | **1.2MB / 1 package** | 26MB / 131 packages | ?MB / 3 packages
+| Install size (including dependencies) | 9.7MB / 129 packages | 11MB / 118 packages | **9.1MB / 119 packages** | 26MB / 131 packages | ?MB / 3 packages
 
 ♦ in production mode (opposite in development mode)
 
