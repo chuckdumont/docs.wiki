@@ -53,7 +53,7 @@ By default, go to `localhost:8080/` to launch your app. In this example's config
 
 ## Automatic Refresh
 
-The _webpack-dev-server_ supports multiple modes to automatic refresh the page:
+The _webpack-dev-server_ supports multiple modes to automatically refresh the page:
 
 * **Iframe mode** (page is embedded in an `iframe` and reloaded on change)
 * **Inline mode** (a small webpack-dev-server client entry is added to the bundle which refresh the page on change)
