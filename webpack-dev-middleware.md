@@ -45,9 +45,9 @@ Switch into lazy mode.
 
 Default: `false`
 
-#### `filename`
-
 In lazy mode: Switch request should trigger the compilation.
+
+#### `filename`
 
 In most cases this equals the webpack configuration option `output.filename`.
 
