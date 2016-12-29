@@ -81,6 +81,7 @@ require("!style!css!less!bootstrap/less/bootstrap.less");
 //    If configuration has some transforms bound to the file, they will not be applied.
 ```
 
+> **Note:** When chaining loaders, they are applied right to left (from the file, back).
 
 ## [[Configuration]]
 
