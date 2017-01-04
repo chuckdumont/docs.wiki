@@ -5,7 +5,7 @@ For documentation to webpack 2.x, please visit our [new documentation page!!](ht
 
 webpack takes modules with dependencies and generates static assets representing those modules.
 
-![modules with dependencies ---webpack---> static assets](http://webpack.github.io/assets/what-is-webpack.png)
+![modules with dependencies ---webpack---> static assets](https://webpack.github.io/assets/what-is-webpack.png)
 
 ## Why another module bundler?
 
