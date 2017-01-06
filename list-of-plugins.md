@@ -786,7 +786,7 @@ var plugins = [];
   ]
 }
 ```
-Automatically opens a browser to your application after webpack or webpack-dev-server completes. If webpack is used, browser-sync is used to launch your build. Learn [more](https://github.com/1337programming/webpack-shell-plugin).
+Automatically opens a browser to your application after webpack or webpack-dev-server completes. If webpack is used, browser-sync is used to launch your build. Learn [more](https://github.com/1337programming/webpack-browser-plugin).
 
 
 
