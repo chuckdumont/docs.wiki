@@ -61,7 +61,7 @@ npm install json-loader --save-dev
 After the file is read from the filesystem, loaders are executed against it in the 
 following order.
 
-1. `preloaders` specified in the [[configuration]]
+1. `preLoaders` specified in the [[configuration]]
 2. `loaders` specified in the [[configuration]]
 3. loaders specified in the request (e.g. `require('raw!./file.js')`)
 4. `postLoaders` specified in the [[configuration]]
