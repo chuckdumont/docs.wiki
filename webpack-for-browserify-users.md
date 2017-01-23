@@ -14,7 +14,7 @@ do
 $ webpack main.js bundle.js
 ```
 
-> webpack doesn't write to stdout. You need to specify a filename. It can't write to stdout because, unlike browserify, it may generate multiple output files.
+> webpack doesn't write to stdout. You need to specify a filename. It can't write to stdout because, unlike browserify, it is ready to generate multiple output files.
 
 ---
 
