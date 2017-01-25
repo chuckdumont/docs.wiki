@@ -313,6 +313,7 @@ module.exports = {
 ``` javascript
 var WebpackDevServer = require("webpack-dev-server");
 var webpack = require("webpack");
+var fs = require("fs");
 
 var compiler = webpack({
   // configuration
