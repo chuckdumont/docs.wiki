@@ -371,7 +371,13 @@ var server = new WebpackDevServer(compiler, {
   // It's a required option.
   publicPath: "/assets/",
   headers: { "X-Custom-Header": "yes" },
-  stats: { colors: true }
+  stats: { colors: true },
+
+  https: {
+    cert: fs.readFileSync("path-to-cert-file.pem"),
+    key: fs.readFileSync("path-to-key-file.pem"),
+    cacert: fs.readFileSync("path-to-cacert-file.pem")
+  }
 });
 server.listen(8080, "localhost", function() {});
 // server.close();
