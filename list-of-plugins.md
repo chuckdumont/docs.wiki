@@ -803,3 +803,28 @@ var plugins = [];
 }
 ```
 Automatically generates over 30 favicons (configurable) for Android, iOS, and the different desktop browsers from one source png. Integrates well with the html-webpack-plugin.
+
+
+### [`WebpackPluginGraphqlSchemaHot`](https://github.com/nodkz/webpack-plugin-graphql-schema-hot) [![npm](https://img.shields.io/npm/dm/nodkz/webpack-plugin-graphql-schema-hot.svg?style=flat-square)]()
+
+``` javascript
+const path = require('path');
+const WebpackPluginGraphqlSchemaHot = require('webpack-plugin-graphql-schema-hot');
+
+var plugins = [];
+{
+  plugins: [
+    new WebpackPluginGraphqlSchemaHot({
+      schemaPath: path.resolve(__dirname, '../schema/index.js'),
+      output: {
+        json: path.resolve(__dirname, '../build/schema.graphql.json'),
+        txt: path.resolve(__dirname, '../build/schema.graphql.txt'),
+      },
+      runOnStart: true,
+      verbose: true,
+      hideErrors: false,
+    }),
+  ]
+}
+```
+This plugin tracks changes in your GraphQL Schema files (main js file and only its dependencies) and generates schema introspection in `json` and `txt` formats.
