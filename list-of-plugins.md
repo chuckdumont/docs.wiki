@@ -827,4 +827,4 @@ var plugins = [];
   ]
 }
 ```
-This plugin tracks changes in your GraphQL Schema files (main js file and only its dependencies) and generates schema introspection in `json` and `txt` formats.
+This plugin tracks changes in your GraphQL Schema and generates its introspection in `json` and `txt` formats.
