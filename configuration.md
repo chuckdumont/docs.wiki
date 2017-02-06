@@ -587,7 +587,7 @@ It describes alternatives for the module name that are tried.
 Indicates dependencies that should not be bundled by webPack but instead remain requested by the resulting bundle. The requesting technique is modified to what is specified by `output.libraryTarget` or on a per dependency basis using a property-value pair object definition. Consequently, the value of `externals` may be a string, object, function, RegExp, or array as follows:
 
 * string: converts exactly matching dependencies request to the technique prescribe by `output.libraryTarget`.
-* object: provides a dictionary object describing he treatment of individual dependencies. The key must exactly match the associated dependencies request. The corresponding value may be `false` to ignore the externalization request and bundle the dependency anyway; `true` to bundle the dependency using the technique prescribed by `output.libraryTarget`; or a string containing two space separated names referring to a request technique per `output.libraryTarget` and a dependency reference, which may be different than the associated key.
+* object: provides a dictionary object describing the treatment of individual dependencies. The key must exactly match the associated dependencies request. The corresponding value may be `false` to ignore the externalization request and bundle the dependency anyway; `true` to bundle the dependency using the technique prescribed by `output.libraryTarget`; or a string containing two space separated names referring to a request technique per `output.libraryTarget` and a dependency reference, which may be different than the associated key.
 * function: `function(context, request, callback(err, result))` The function is called on each dependency. If a result is passed to the callback function this value is handled like a property value of an object (above bullet point).
 * RegExp: Every matching dependency becomes external. The matching text is used as the `request` for the external dependency.  Because the `request` _is the exact code_ used to generate the external code hook, if you are matching a commonjs package (e.g. '../some/package.js'), use the function external strategy instead. You can then import the package via `callback(null, "require('" + request + "')"`, which generates a `module.exports = require('../some/package.js');`, using require outside of webpack context.
 * array: Multiple values of the scheme (recursive).
@@ -602,9 +602,9 @@ Example:
 			a: false, // a is not external
 			b: true, // b is external `module.exports = b`
 			"./c": "c", // "./c" is external `module.exports = c`
-			"./d": "var d" // "./d" is external `module.exports = ./d`  <-- would be syntax error
-                        "./f": "commonjs2 ./a/b" // "./f" is external `module.exports = require("./a/b")`
-                        "./f": "commonjs ./a/b" // ...same as commonjs2
+			"./d": "var d", // "./d" is external `module.exports = ./d`  <-- would be syntax error
+                        "./f": "commonjs2 ./a/b", // "./f" is external `module.exports = require("./a/b")`
+                        "./f": "commonjs ./a/b", // ...same as commonjs2
                         "./f": "this ./a/b" // "./f" is external `(function() { module.exports = this["./a/b"]; }())`
 		},
 		// Every non-relative module is external
