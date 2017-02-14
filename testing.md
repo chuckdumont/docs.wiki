@@ -22,7 +22,7 @@ open index.html
 The webpack-dev-server will automatically create a HTML page which loads the script. It also re-executes the tests when files have changed.
 
 ``` sh
-webpack-dev-server 'mocha!./test.js' --hot --inline --output-filename test.js
+webpack-dev-server 'mocha-loader!./test.js' --hot --inline --output-filename test.js
 open http://localhost:8080/test
 ```
 
