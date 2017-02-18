@@ -350,7 +350,7 @@ The runtime behavior isn't changed.
 
 ### `module.loaded`
 
-This is `false` if the module is currently executing, and `false` if the sync execution has finished.
+This is `false` if the module is currently executing, and `true` if the sync execution has finished.
 
 Style: node.js (for compatibility!)
 
