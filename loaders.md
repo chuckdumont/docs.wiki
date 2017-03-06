@@ -14,7 +14,7 @@ Notice the `!` syntax separating the loader from the module path? Loaders, like 
 require("./loaders/my-loader!./my-awesome-module");
 ```
 
-Loaders can be also be chained together by separating loaders with the `!`. This is helpful for applying multiple transformations to a file in a pipeline.
+Loaders can also be chained together by separating loaders with the `!`. This is helpful for applying multiple transformations to a file in a pipeline.
 
 ```javascript
 require("style-loader!css-loader!less-loader!./my-styles.less");
