@@ -43,6 +43,7 @@
 * [`regexp-replace`](https://github.com/EventMobi/regexp-replace-loader): Replace RegExp matches with a string
 * [`icon-maker`](https://github.com/unimonkiez/icon-maker-loader): Load SVG and bundle it to font and css, returns the class string to use that icon.
 * [`skeleton`](https://github.com/anseki/skeleton-loader): Execute your custom procedure. It works as your custom loader.
+* [`pre-proc`](https://github.com/anseki/pre-proc-loader): Super simple preprocessor.
 
 
 ## packaging
