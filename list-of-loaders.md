@@ -90,6 +90,7 @@
 * [`web-components`](https://www.npmjs.com/package/web-components-loader): Makes it incredibly easy to import a multi-file Web Component into your project.
 * [`htmlclean`](https://github.com/anseki/htmlclean-loader): Simple and safety HTML/SVG cleaner to minify without changing its structure.
 * [`sprite`](https://github.com/youzan/sprite-loader): Collects images from style sheet and creates image sprite.
+* [`react-declaration`](https://github.com/kudla/react-declaration-loader): Populates JSX sources with React declaration.
 
 ## dialects
 
