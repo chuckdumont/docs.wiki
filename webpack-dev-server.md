@@ -56,12 +56,12 @@ By default, go to `localhost:8080/` to launch your app. In this example's config
 The _webpack-dev-server_ supports multiple modes to automatically refresh the page:
 
 * **Iframe mode** (page is embedded in an `iframe` and reloaded on change)
-* **Inline mode** (a small webpack-dev-server client entry is added to the bundle which refresh the page on change)
+* **Inline mode** (a small webpack-dev-server client entry is added to the bundle which refreshes the page on change)
 
-Each mode also supports **Hot Module Replacement**. In Hot Module replacement, the bundle is notified that a change happened (rather than a full page reload). A Hot Module Replacement runtime could then load the updated modules and inject them into a running app.
+Each mode also supports **Hot Module Replacement**. In Hot Module Replacement, the bundle is notified that a change happened.  Rather than a full page reload, a Hot Module Replacement runtime could then load the updated modules and inject them into a running app.
 
 ### Iframe mode
-To use the iframe mode no additional configuration is needed. Just navigate the browser to `http://«host»:«port»/webpack-dev-server/«path»`. 
+No additional configuration is needed to use the iframe mode. Just navigate the browser to `http://«host»:«port»/webpack-dev-server/«path»`. 
 
 With the above configuration: `http://localhost:8080/webpack-dev-server/index.html`.
 
