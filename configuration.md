@@ -682,6 +682,10 @@ You can pass an object to enable it and let webpack use the passed object as cac
 Switch loaders to debug mode.
 
 
+## `watch`
+
+Watch files for changes. This can be also used in combination with webpack-stream (and gulp for example).
+
 
 ## `devtool`
 
