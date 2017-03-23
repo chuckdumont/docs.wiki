@@ -16,7 +16,7 @@ AMD and CommonJs specify different methods to load code on demand. Both are supp
 require.ensure(dependencies, callback)
 ```
 
-The `require.ensure` method ensures that every dependency in `dependencies` can be synchronously required when calling the `callback`. `callback` has no parameter.
+The `require.ensure` method ensures that every dependency in `dependencies` can be synchronously required when calling the `callback`. An implementation of the require function is sent as a parameter to the callback.
 
 Example:
 
