@@ -93,13 +93,13 @@ In your code:
 var env = process.env.NODE_ENV;
 ```
 
-## output
-
 ### [`DotenvWebpack`](https://github.com/mrsteele/dotenv-webpack) [![npm](https://img.shields.io/npm/dm/dotenv-webpack.svg?style=flat-square)]()
 ``` javascript
 new DotenvWebpack([options]);
 ```
 Wraps [dotenv](https://www.npmjs.com/package/dotenv) to include environment variables in your bundle. Only includes **explicitly defined variables** in the final bundle.
+
+## output
 
 ### `BannerPlugin`
 
