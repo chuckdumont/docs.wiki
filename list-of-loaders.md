@@ -240,3 +240,4 @@
 * [`sassdoc`](https://github.com/domjtalbot/sassdoc-loader): Scss documentation with [SassDoc](https://github.com/SassDoc/sassdoc) 
 * [`performance-loader`](https://github.com/maxkostow/performance-loader): profile module performance
 * [`license-loader`](https://github.com/cchamberlain/license-loader): Injects licenses and metadata as inline banners in output bundle.
+* [`strict-loader`](https://github.com/mistadikay/strict-loader): Adds `'use strict';` in the beginning of each source
