@@ -191,6 +191,7 @@
 * [`theo`](https://github.com/Autodesk/theo-loader) Loads Design Tokens files transformed by [theo](https://github.com/salesforce-ux/theo)
 * [`bulma`](https://github.com/stipsan/bulma-loader) Customize [Bulma](http://bulma.io/) in your [css-modules](https://github.com/css-modules/css-modules).
 * [`css-to-string`](https://github.com/smithad15/css-to-string-loader) Convert the output of the [`css-loader`](https://github.com/webpack/css-loader) back to a string.
+* [`animation`](https://github.com/maxpleaner/animation-loader): Manipulate gifs and convert them to webm.
 
 ## translation
 
