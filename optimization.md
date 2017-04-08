@@ -22,7 +22,7 @@ If you use some libraries with cool dependency trees, it may occur that some fil
 
 This feature adds some overhead to the entry chunk.
 
-
+This option is redundant in webpack 2.
 
 ## Chunks
 
