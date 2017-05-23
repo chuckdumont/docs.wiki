@@ -741,6 +741,26 @@ plugins: [
 
 Get notification on bundler build errors. On that occasion, a bell character will be written to STDERR output.
 
+### [`WebpackBuildNotifierPlugin`]https://github.com/RoccoC/webpack-build-notifier) [![npm](https://img.shields.io/npm/v/webpack-build-notifier.svg?style=flat-square)]()
+
+``` javascript
+// webpack.config.js
+var WebpackBuildNotifierPlugin = require('webpack-build-notifier');
+
+module.exports = {
+  // ... snip ...
+  plugins: [
+    new WebpackBuildNotifierPlugin({
+      title: "My Project Webpack Build",
+      logo: path.resolve("./img/favicon.png"),
+      suppressSuccess: true
+    })
+  ],
+  // ... snip ...
+}
+```
+Another plugin which displays OS-level notifications for Webpack build errors and warnings.
+
 ### [`WebpackShellPlugin `](https://github.com/1337programming/webpack-shell-plugin) [![npm](https://img.shields.io/npm/dm/webpack-shell-plugin.svg?style=flat-square)]()
 
 ``` javascript
