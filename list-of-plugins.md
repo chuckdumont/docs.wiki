@@ -741,7 +741,7 @@ plugins: [
 
 Get notification on bundler build errors. On that occasion, a bell character will be written to STDERR output.
 
-### [`WebpackBuildNotifierPlugin`](https://github.com/RoccoC/webpack-build-notifier) [![npm](https://img.shields.io/npm/v/webpack-build-notifier.svg?style=flat-square)]()
+### [`WebpackBuildNotifierPlugin`](https://github.com/RoccoC/webpack-build-notifier) [![npm](https://img.shields.io/npm/dm/webpack-build-notifier.svg?style=flat-square)]()
 
 ``` javascript
 // webpack.config.js
