@@ -759,7 +759,7 @@ module.exports = {
   // ... snip ...
 }
 ```
-Another plugin which displays OS-level notifications for Webpack build errors and warnings.
+A plugin which displays OS-level notifications for Webpack build errors and warnings.
 
 ### [`WebpackShellPlugin `](https://github.com/1337programming/webpack-shell-plugin) [![npm](https://img.shields.io/npm/dm/webpack-shell-plugin.svg?style=flat-square)]()
 
