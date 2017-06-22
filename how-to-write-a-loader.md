@@ -28,6 +28,22 @@ module.exports = function(source, map) {
 };
 ```
 
+``` javascript
+// raw-loader's source - just converts your file to a string with "module.exports=" appended
+// This is basically the simplest real world loader.
+/*
+	MIT License http://www.opensource.org/licenses/mit-license.php
+	Author Tobias Koppers @sokra
+*/
+module.exports = function(content) {
+	this.cacheable && this.cacheable();
+	this.value = content;
+	return "module.exports = " + JSON.stringify(content);
+}
+module.exports.seperable = true;
+```
+
+
 ## Guidelines
 
 (Ordered by priority, first one should get the highest priority)
