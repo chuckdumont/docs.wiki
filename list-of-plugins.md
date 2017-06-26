@@ -1,4 +1,4 @@
-## config 
+## config
 
 ### `NormalModuleReplacementPlugin`
 
@@ -13,7 +13,7 @@ If `newResource` is a function, it is expected to overwrite the 'request' attrib
 
 ``` javascript
 new webpack.ContextReplacementPlugin(
-				resourceRegExp, 
+				resourceRegExp,
 				[newContentResource],
 				[newContentRecursive],
 				[newContentRegExp])
@@ -87,7 +87,7 @@ new webpack.EnvironmentPlugin([
 ])
 ```
 
-In your code: 
+In your code:
 
 ``` javascript
 var env = process.env.NODE_ENV;
@@ -229,7 +229,7 @@ new webpack.optimize.UglifyJsPlugin({
 ```
 
 With this the plugin will not mangle any occurrence of `$super`, `$`, `exports` or `require`.
- 
+
 ### [`ngAnnotatePlugin`](https://github.com/jeffling/ng-annotate-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ng-annotate-webpack-plugin.svg?style=flat-square)]()
 ``` javascript
 new ngAnnotatePlugin([options]);
@@ -486,23 +486,23 @@ console.log("Running App version " + VERSION);
 if(!BROWSER_SUPPORTS_HTML5) require("html5shiv");
 ```
 
-Each key passed into `DefinePlugin` is an identifier or multiple identifiers joined with `.`. 
+Each key passed into `DefinePlugin` is an identifier or multiple identifiers joined with `.`.
 
-* If the value is a string it will be used as a code fragment. 
-* If the value isn't a string, it will be stringified (including functions). 
+* If the value is a string it will be used as a code fragment.
+* If the value isn't a string, it will be stringified (including functions).
 * If the value is an object all keys are defined the same way.
 * If you prefix `typeof` to the key, it's only defined for typeof calls.
 
 The values will be inlined into the code which allows a minification pass to remove the redundant conditional.
 
-Example: 
+Example:
 
 ``` javascript
 if (!PRODUCTION)
 	console.log('Debug info')
 if (PRODUCTION)
 	console.log('Production log')
-````` 
+`````
 After passing through webpack with no minification results in:
 
 ``` javascript
@@ -510,13 +510,13 @@ if (!true)
 	console.log('Debug info')
 if (true)
 	console.log('Production log')
-````` 
+`````
 
 and then after a minification pass results in:
 
 ``` javascript
 console.log('Production log')
-````` 
+`````
 
 
 
@@ -528,7 +528,7 @@ new webpack.ProvidePlugin(definitions)
 
 Automatically loaded modules. Module (value) is loaded when the identifier (key) is used as free variable in a module. The identifier is filled with the exports of the loaded module.
 
-Example: 
+Example:
 
 ``` javascript
 new webpack.ProvidePlugin({
@@ -548,7 +548,7 @@ Use [rewire](https://github.com/jhnns/rewire) in webpack.
 
 ### [`NgRequirePlugin`](https://github.com/randing89/ngrequire-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ngrequire-webpack-plugin.svg?style=flat-square)]()
 
-Automatically require AngularJS modules without explicitly write `require` statement. 
+Automatically require AngularJS modules without explicitly write `require` statement.
 ``` javascript
 {
   plugins: [
@@ -681,7 +681,7 @@ new HtmlWebpackPlugin({ title: 'Webpack App' })
 ```
 
 Generates a solid base html page for your web application with all your webpack generated css and js files built in.
-Supports custom templates, favicon, html-minifications and more: 
+Supports custom templates, favicon, html-minifications and more:
 
 ### [`StaticSiteGeneratorWebpackPlugin`](https://github.com/markdalgleish/static-site-generator-webpack-plugin) [![npm](https://img.shields.io/npm/dm/static-site-generator-webpack-plugin.svg?style=flat-square)]()
 
@@ -856,3 +856,20 @@ var plugins = [];
 }
 ```
 This plugin tracks changes in your GraphQL Schema and generates its introspection in `json` and `txt` formats.
+
+### [`DojoWebpackPlugin`](https://github.com/OpenNTF/dojo-webpack-plugin) [![npm](https://img.shields.io/npm/dm/nodkz/dojo-webpack-plugin.svg?style=flat-square)]()
+```javascript
+const DojoWebpackPlugin = require('dojo-webpack-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new DojoWepackPlugin({
+      loaderConfig: require('./dojoLoaderConfig'),
+      locales: ['en', 'es', 'fr']
+    });
+  ]
+}
+```
+
+This plugin provides support for building Dojo 1.x applications with Webpack 1.x.  Support for Webpack 2.x to follow.
