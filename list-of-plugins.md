@@ -735,8 +735,8 @@ Uploads your content to s3. Can also run your html files through [cdnizer](https
 var BellOnBundlerErrorPlugin = require('bell-on-bundler-error-plugin')
 
 {
-plugins: [
-  new BellOnBundlerErrorPlugin()
+  plugins: [
+    new BellOnBundlerErrorPlugin()
   ]
 }
 ```
